@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d7d4bd0e57c71941a44c66b833cf94c, type: 3}
+  m_Name: Enemy_Rifleman
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Enemies.RiflemanData
+  displayName: Rifleman
+  prefab: {fileID: 8347619295411590623, guid: d60dc013c88e0ce4f98b6a150bee23bb, type: 3}
+  maxHp: 1
+  moveSpeed: 2.5
+  score: 100
+  deathVariants: 3
+  corpseSeconds: 1.5
+  hitStopOnKill: 0
+  deathCue: {fileID: 11400000, guid: a6d90359f33b20b47ad9a1d267db74bd, type: 2}
+  visualOverride: {fileID: 0}
+  telegraph: 0.5
+  cooldown: 2
+  deathExplosion: {fileID: 0}
+  stopDistance: 7
+  bullet: {fileID: 11400000, guid: 422c414f24417064d9afe486ff0d3339, type: 2}
+  muzzle: {x: 0.5, y: 0.9}
+  doorTelegraph: 0.5

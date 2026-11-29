@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0815d7d7fd3a16647b405dbbbfe50d41, type: 3}
+  m_Name: Boss_ScarabCrusher
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Enemies.BossData
+  displayName: Scarab Crusher
+  maxHp: 240
+  phase2Threshold: 0.6
+  phase3Threshold: 0.3
+  score: 10000
+  phases:
+  - attackInterval: 3.5
+    chargeSpeed: 8
+    telegraph: 1
+    shellMarkerLead: 0.8
+    weakSpotMultiplier: 1
+    recoverTime: 0.8
+  - attackInterval: 2.8
+    chargeSpeed: 9
+    telegraph: 0.8
+    shellMarkerLead: 0.8
+    weakSpotMultiplier: 1
+    recoverTime: 0.6
+  - attackInterval: 2
+    chargeSpeed: 10
+    telegraph: 0.6
+    shellMarkerLead: 0.6
+    weakSpotMultiplier: 1.5
+    recoverTime: 0.4
+  shellCount: 3
+  shellSpacing: 0.3
+  shellOffset: 2.5
+  shellFlight: 1.2
+  shell: {fileID: 11400000, guid: 80cdc010cc7a72347b8ed0b9254929a1, type: 2}
+  shellMuzzle: {x: 0, y: 3}
+  sprayCount: 5
+  spraySpreadDeg: 60
+  shrapnel: {fileID: 11400000, guid: 6637465cf1bcf6a47a0e3b1521600e35, type: 2}
+  sprayMuzzle: {x: 1.5, y: 2}
+  summonInterval: 15
+  summonCount: 2
+  summonEnemy: {fileID: 11400000, guid: 95ff02d3fa858fd43ac50dad62928ed1, type: 2}
+  deathDuration: 3
+  panicAt: 0.1
+  arenaWidth: 20
+  contactDamage: 1
+  introSeconds: 2
+  armourBreakSeconds: 1
+  chargeEdgeMargin: 2.5
+  introWalkSpeed: 1.5
+  chainInterval: 0.25
+  chainExplosion: {fileID: 11400000, guid: 1ccdb08408e84b84eb9bbc73f2e4dcf7, type: 2}
+  deathShake: {x: 0.5, y: 0.4}
+  visualOverride: {fileID: 0}

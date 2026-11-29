@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 821bbb2487050ab459f054a5c6ca7081, type: 3}
+  m_Name: CameraData
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Cameras.CameraData
+  lead: 2
+  followSharpness: 6
+  fixedY: 5
+  halfWidth: 10
+  halfHeight: 5.625
+  ppu: 32
+  refRes: {x: 640, y: 360}

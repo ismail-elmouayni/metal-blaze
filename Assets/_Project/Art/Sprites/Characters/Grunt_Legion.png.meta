@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: d6e6b7db930f4974cb02a56b307679f0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5589185657348521479
+    second: Grunt_Legion_0
+  - first:
+      213: -6392463841571432577
+    second: Grunt_Legion_1
+  - first:
+      213: 1576011639734750872
+    second: Grunt_Legion_2
+  - first:
+      213: 2378502039515101627
+    second: Grunt_Legion_3
+  - first:
+      213: -4421107455665968532
+    second: Grunt_Legion_4
+  - first:
+      213: -6245458987767351649
+    second: Grunt_Legion_5
+  - first:
+      213: 7866194483598614168
+    second: Grunt_Legion_6
+  - first:
+      213: 1034431470326469805
+    second: Grunt_Legion_7
+  - first:
+      213: 7627928235761218325
+    second: Grunt_Legion_8
+  - first:
+      213: 4479864749360300700
+    second: Grunt_Legion_9
+  - first:
+      213: 4764390703147487612
+    second: Grunt_Legion_10
+  - first:
+      213: -4491712931801551248
+    second: Grunt_Legion_11
+  - first:
+      213: 5074392020465366007
+    second: Grunt_Legion_12
+  - first:
+      213: 8762642174201108669
+    second: Grunt_Legion_13
+  - first:
+      213: -8007804598080522340
+    second: Grunt_Legion_14
+  - first:
+      213: -8632257938645613588
+    second: Grunt_Legion_15
+  - first:
+      213: -5962007014661351966
+    second: Grunt_Legion_16
+  - first:
+      213: 2565334580232004187
+    second: Grunt_Legion_17
+  - first:
+      213: -5926458999507249597
+    second: Grunt_Legion_18
+  - first:
+      213: -7371786105871085998
+    second: Grunt_Legion_19
+  - first:
+      213: 4302799031117022559
+    second: Grunt_Legion_20
+  - first:
+      213: -1417179686383931318
+    second: Grunt_Legion_21
+  - first:
+      213: 1066694870664709041
+    second: Grunt_Legion_22
+  - first:
+      213: 5389043353862901058
+    second: Grunt_Legion_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: grunt_stand_r
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 262
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d955f20851c0ec04f819b6c7e37f8803
+      internalID: 45861353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_crouch_r
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 262
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eb47814fb720e641b3517d1fad8172e
+      internalID: -344008407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_jump_r
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 262
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f8a275e5fc07d48b15ae07bdf6590e
+      internalID: -1599595462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_stand_l
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 210
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5317fd61ad493754ba3c5ae3cf63215c
+      internalID: 758063368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_crouch_l
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 210
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eeede91af959b84ca5773d639560e32
+      internalID: 768042082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_jump_l
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 210
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50b7e9beb584f4a4c89e23f2439d19e2
+      internalID: 244687858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_hurt_r
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 158
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d48fc584449b61e4a9d9db5267b7fb8d
+      internalID: -205750847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_hurt_l
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 106
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44adc866e9b350542ad68533660c04fe
+      internalID: -251445722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_r_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 54
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc54c927833e2e747a0a9d6dd689d80f
+      internalID: -1717506607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_r_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 54
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e873d9d15e4c9404990263f576f783e0
+      internalID: -548873039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_r_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 54
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe9abefd31e8ed440aaaf0af448cf1ac
+      internalID: 215488340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_r_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 54
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3613674c94eeed4cb818a3a91a455d6
+      internalID: -1788908485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_r_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 54
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f42e610c981d64b409466d3799650256
+      internalID: 5785971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_r_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 54
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b32703381e0cc7e4f8bb59b2ddc14c25
+      internalID: 431030696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_r_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 54
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8422893274ac82348bbf1bf69352f2a6
+      internalID: -340793626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_r_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 54
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc81af5c75344894f9bd08445137a5c5
+      internalID: 8701322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_l_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09289a22cb5c12e46afc472414480670
+      internalID: -304427565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_l_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 2
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4571d4c72127ce40afc16db64af7514
+      internalID: 2109105109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_l_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 2
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a6af7eb1227586489f9fedbee8d7629
+      internalID: -1564121766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_l_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb78c45f5c46d384296148be7dd0743a
+      internalID: 51892550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_l_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb401e6acfb438b44ab7381491c7aad3
+      internalID: 852344254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_l_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 2
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a00fe6c1d1c0514f99296b6d786e5cb
+      internalID: 74493002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_l_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 2
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bca643041670add459d9a8b5899e5ddf
+      internalID: 363187583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: grunt_run_l_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 2
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4673b830e862f7c40b4abfbc1adf9b73
+      internalID: -1755061157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8b91ccc31f574ae4ba71ef3e451c9b7b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      grunt_crouch_l: 768042082
+      grunt_crouch_r: -344008407
+      grunt_hurt_l: -251445722
+      grunt_hurt_r: -205750847
+      grunt_jump_l: 244687858
+      grunt_jump_r: -1599595462
+      grunt_run_l_0: -304427565
+      grunt_run_l_1: 2109105109
+      grunt_run_l_2: -1564121766
+      grunt_run_l_3: 51892550
+      grunt_run_l_4: 852344254
+      grunt_run_l_5: 74493002
+      grunt_run_l_6: 363187583
+      grunt_run_l_7: -1755061157
+      grunt_run_r_0: -1717506607
+      grunt_run_r_1: -548873039
+      grunt_run_r_2: 215488340
+      grunt_run_r_3: -1788908485
+      grunt_run_r_4: 5785971
+      grunt_run_r_5: 431030696
+      grunt_run_r_6: -340793626
+      grunt_run_r_7: 8701322
+      grunt_stand_l: 758063368
+      grunt_stand_r: 45861353
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

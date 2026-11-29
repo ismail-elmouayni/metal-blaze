@@ -1,0 +1,2719 @@
+fileFormatVersion: 2
+guid: 631b040d3ee95f4428d4a13249bcc877
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1614386854095375210
+    second: Heroine_0
+  - first:
+      213: 5289333691348258285
+    second: Heroine_1
+  - first:
+      213: -7146768899819376278
+    second: Heroine_2
+  - first:
+      213: -2287731422635575411
+    second: Heroine_3
+  - first:
+      213: 5866059909211144724
+    second: Heroine_4
+  - first:
+      213: -6317637408361807450
+    second: Heroine_5
+  - first:
+      213: 3277866232988214789
+    second: Heroine_6
+  - first:
+      213: 1693048546758853314
+    second: Heroine_7
+  - first:
+      213: -3386990043900237072
+    second: Heroine_8
+  - first:
+      213: -4252026509261961801
+    second: Heroine_9
+  - first:
+      213: 7879710144821326850
+    second: Heroine_10
+  - first:
+      213: -7607418700292164033
+    second: Heroine_11
+  - first:
+      213: -3229008573719004362
+    second: Heroine_12
+  - first:
+      213: 2162944451489563576
+    second: Heroine_13
+  - first:
+      213: -6445286305637266645
+    second: Heroine_14
+  - first:
+      213: 6166724996084200099
+    second: Heroine_15
+  - first:
+      213: 1304715360688614870
+    second: Heroine_16
+  - first:
+      213: -4295255862172346591
+    second: Heroine_17
+  - first:
+      213: 5281326853390673753
+    second: Heroine_18
+  - first:
+      213: -7949784400304923080
+    second: Heroine_19
+  - first:
+      213: 9003588341160719245
+    second: Heroine_20
+  - first:
+      213: 2114617477899699469
+    second: Heroine_21
+  - first:
+      213: 883389856960939245
+    second: Heroine_22
+  - first:
+      213: 6168527488383136054
+    second: Heroine_23
+  - first:
+      213: -3473231082804724771
+    second: Heroine_24
+  - first:
+      213: -922193089533208848
+    second: Heroine_25
+  - first:
+      213: -3004502531400665009
+    second: Heroine_26
+  - first:
+      213: 5600350834240884045
+    second: Heroine_27
+  - first:
+      213: 8748382681883079373
+    second: Heroine_28
+  - first:
+      213: 4998248992950292999
+    second: Heroine_29
+  - first:
+      213: -1926888969529962294
+    second: Heroine_30
+  - first:
+      213: -7530733909900942796
+    second: Heroine_31
+  - first:
+      213: 2720700734312895082
+    second: Heroine_32
+  - first:
+      213: -2404758282220420341
+    second: Heroine_33
+  - first:
+      213: 5853654125814808903
+    second: Heroine_34
+  - first:
+      213: 4895153358036913426
+    second: Heroine_35
+  - first:
+      213: -6801464128262990573
+    second: Heroine_36
+  - first:
+      213: 5383807285015921898
+    second: Heroine_37
+  - first:
+      213: 759089148804513542
+    second: Heroine_38
+  - first:
+      213: -4639016966389402877
+    second: Heroine_39
+  - first:
+      213: 2919241638690903028
+    second: Heroine_40
+  - first:
+      213: -1573689545883131649
+    second: Heroine_41
+  - first:
+      213: 5554276194215448696
+    second: Heroine_42
+  - first:
+      213: -5205781628044064795
+    second: Heroine_43
+  - first:
+      213: -5958177735384811703
+    second: Heroine_44
+  - first:
+      213: -2751828349238253037
+    second: Heroine_45
+  - first:
+      213: -5054504194555791980
+    second: Heroine_46
+  - first:
+      213: 4024542668844085976
+    second: Heroine_47
+  - first:
+      213: -23945082765302668
+    second: Heroine_48
+  - first:
+      213: 1159691501547171272
+    second: Heroine_49
+  - first:
+      213: -2621124868364293349
+    second: Heroine_50
+  - first:
+      213: 782434438292653142
+    second: Heroine_51
+  - first:
+      213: 707930494183044112
+    second: Heroine_52
+  - first:
+      213: 5066605263256624833
+    second: Heroine_53
+  - first:
+      213: 201134531265397043
+    second: Heroine_54
+  - first:
+      213: 9057748983858888299
+    second: Heroine_55
+  - first:
+      213: 6017818390398609729
+    second: Heroine_56
+  - first:
+      213: -1787920960476242608
+    second: Heroine_57
+  - first:
+      213: -5126372179875057758
+    second: Heroine_58
+  - first:
+      213: -4012254516284849366
+    second: Heroine_59
+  - first:
+      213: -1656097544977253993
+    second: Heroine_60
+  - first:
+      213: -4800370008406331980
+    second: Heroine_61
+  - first:
+      213: -3372026416145760417
+    second: Heroine_62
+  - first:
+      213: 5872777468418056043
+    second: Heroine_63
+  - first:
+      213: 4153504847701703703
+    second: Heroine_64
+  - first:
+      213: 3087782222691005678
+    second: Heroine_65
+  - first:
+      213: 8978099440563312154
+    second: Heroine_66
+  - first:
+      213: 1987311908237674045
+    second: Heroine_67
+  - first:
+      213: 4886625360110812915
+    second: Heroine_68
+  - first:
+      213: 6460690899219744956
+    second: Heroine_69
+  - first:
+      213: 449887563195388963
+    second: Heroine_70
+  - first:
+      213: 3669629917548856740
+    second: Heroine_71
+  - first:
+      213: -2270309776538725439
+    second: Heroine_72
+  - first:
+      213: 2951242259694041617
+    second: Heroine_73
+  - first:
+      213: -2458702856162158402
+    second: Heroine_74
+  - first:
+      213: 4259956933722732380
+    second: Heroine_75
+  - first:
+      213: -1581671376041500616
+    second: Heroine_76
+  - first:
+      213: 4419374100197218652
+    second: Heroine_77
+  - first:
+      213: -2181202232626549123
+    second: Heroine_78
+  - first:
+      213: 2786765279231774805
+    second: Heroine_79
+  - first:
+      213: 2081922777047402844
+    second: Heroine_80
+  - first:
+      213: 6770983982052442257
+    second: Heroine_81
+  - first:
+      213: -2056713513233801796
+    second: Heroine_82
+  - first:
+      213: -2036293804637540565
+    second: Heroine_83
+  - first:
+      213: -8365482953043554458
+    second: Heroine_84
+  - first:
+      213: -6707880819628625767
+    second: Heroine_85
+  - first:
+      213: 5803874128902371046
+    second: Heroine_86
+  - first:
+      213: -4326909195853286950
+    second: Heroine_87
+  - first:
+      213: -8901208336854207645
+    second: Heroine_88
+  - first:
+      213: -1307341951585410971
+    second: Heroine_89
+  - first:
+      213: 4732464316153980504
+    second: Heroine_90
+  - first:
+      213: 8104168103291385569
+    second: Heroine_91
+  - first:
+      213: -2637809182017682703
+    second: Heroine_92
+  - first:
+      213: 7547340851299968956
+    second: Heroine_93
+  - first:
+      213: 5657544023790826390
+    second: Heroine_94
+  - first:
+      213: 390583733712818061
+    second: Heroine_95
+  - first:
+      213: -7320813245049023009
+    second: Heroine_96
+  - first:
+      213: 4625692978330615848
+    second: Heroine_97
+  - first:
+      213: -5157889887844476441
+    second: Heroine_98
+  - first:
+      213: 601884873082343439
+    second: Heroine_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: heroine_stand_r
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 852
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e044e89ce5234e94e9fa1fac9ccb625d
+      internalID: 579438231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_crouch_r
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 852
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61f3c230647a0974b8094ee0fada8020
+      internalID: -1520631944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_jump_r
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 852
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64be9f4b9ef116f4aa3a8aadb808f041
+      internalID: 1702693590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_stand_l
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29cddea3e9f82df49b70a67e9d6b4772
+      internalID: -116694944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_crouch_l
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 800
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e7cbae413a1554aa673a8a5bde5008
+      internalID: -296408974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_jump_l
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 800
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45ec55d646a24e84ebefca70d7e23fa0
+      internalID: 923378171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_hurt_r
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 748
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37252e1388afb6849976c4bd678945a3
+      internalID: 1061194420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_hurt_l
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 369803021c66f9d4aa3f3cd6d22f7650
+      internalID: -226909959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_r_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 644
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f58af923bd6b264092033fe3ae6ff44
+      internalID: -1263153387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_r_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 644
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88d6694f6f2326d43abde45efcc51670
+      internalID: -1487016530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_r_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 644
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60f4f25660a0130459207cf220b10dad
+      internalID: -1574892901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_r_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 644
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0292af971a27ba34d813507d443d8c44
+      internalID: -2112628924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_r_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 644
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 677547410b6ed674a9ac025b2ec5b3c8
+      internalID: 726528158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_r_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 644
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef0a9b205e2cd2f498f3f895b4d80153
+      internalID: -452776419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_r_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 644
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4c72778d9b2918448197da169f341aa
+      internalID: -1034141187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_r_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 644
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fa0349ee1df7ce46a722b21439ff7ee
+      internalID: -206026748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_l_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 592
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 213f0738d231b0f4287135f3a179ddc6
+      internalID: 135033823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_l_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 592
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b0e5acb838f8dd4bb72fb31005f0155
+      internalID: -1584407823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_l_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 592
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b81e37fa4573c24f85d09acbb612b4e
+      internalID: 1520862213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_l_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 592
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a09867b1e8b4346ab904aaf75b3279
+      internalID: 1281520772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_l_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 592
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 231e11e5d5758aa43a9f9bdfe6c004c0
+      internalID: -2003200698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_l_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 592
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73b349ca260c6c843ac0c69d70a2db17
+      internalID: 2095054009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_l_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 592
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae98fcb18a81c7545847b616e275dca3
+      internalID: -1761917899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_run_l_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 592
+        width: 50
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 583da5029d8cdac429d33fb1c6ce2597
+      internalID: -1945535922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_a_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 533
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c29beefba8461da4bbb607ebc68ebf30
+      internalID: -1018200531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_a_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 533
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f832b660774a30345b4ee8c4b8c05473
+      internalID: 6568790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_a_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 533
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9d10ebfc26702c48b5dd10c96e5a232
+      internalID: 553547439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_a_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 533
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f317e6d79450f2b4f94ed7e7f85d747e
+      internalID: -1038596538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_a_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 533
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 588a306a5dbacd04f8906b1095bdc491
+      internalID: 1616152406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_a_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 533
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00980d8ad0b64084e8f375183ed0f072
+      internalID: 51047960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_b_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 474
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec2508957e0dfd44ba39a760efa6ca6
+      internalID: 1658565562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_b_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 474
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0485100f070d22e4c92fd36697200568
+      internalID: -1272471931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_b_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 474
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 608effa3f30b3b9438042785b822f328
+      internalID: -282398675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_b_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 474
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac5d2baf6a1dd78459024455813824e5
+      internalID: -723475819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_b_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 474
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76610a85d2d0a01409400157b4cac635
+      internalID: 1812393469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_aimstand_b_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 474
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf26ba755ae85a4bbcf7aa574524061
+      internalID: -2105556132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 415
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2c7c27dc79e4c4ca0d9ae910bc5bfd
+      internalID: 1289421725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a0_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 415
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd188f3daf264aa41a7ce53fac60adab
+      internalID: -2019457724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a0_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 415
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbeb675430a864a48aca50fa3be57fc1
+      internalID: 1273879719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a0_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 415
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d18ea20948aa3e64490df39f9416eea9
+      internalID: -2101869792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a0_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 415
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 208523c26d0839941899ce00a67020e2
+      internalID: 407951315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a0_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 415
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c3057ba1a86c6468c50b0a521daa33
+      internalID: 1629772954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a0_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 415
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecb319f1867864340aabca6ca87ee963
+      internalID: -219928476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a0_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 415
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd992023aaf76f54f85a6eaa2a88c9c5
+      internalID: 1936319104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 356
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b05b461b90a5ba4ab0b1ff315641f50
+      internalID: 1825456371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a1_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 356
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e74a311340a90474286a9aa3c1d02e11
+      internalID: 741827844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a1_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 356
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cf4fd72bcc59d84dbdbbcbfc3179456
+      internalID: 1142283939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a1_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 356
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67225d0f4047f344c933951c43a1fef6
+      internalID: 898818402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a1_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 356
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb9248dacb895a04fa6f64da09171827
+      internalID: -1466583997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a1_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 356
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b03250e7ba837444b1ead6293188261
+      internalID: -996237761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a1_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 356
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63080fad18515444db5d82424c37f0d8
+      internalID: -1365904270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a1_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 356
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ef8ed4af93f1e142b233e3606e8936e
+      internalID: -653473054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 297
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 688be20342b454a4da14775e017ad341
+      internalID: -1986997613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a2_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 297
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba7eaba4edd733e449e84549e3e92725
+      internalID: 517414315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a2_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 297
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d394f2b1ec636147af579fc13179cfa
+      internalID: -1413763948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a2_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 297
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da035df6debdba142a8588f00b650814
+      internalID: -326533938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a2_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 297
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a5be9e865f1e5409c7d4e3d49f8a68
+      internalID: -1716234221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a2_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 297
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f923c1f9bd34b3e42bc93fff647c8932
+      internalID: -1493029612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a2_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 297
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eb34a22a67955d4aa59b55dee4510d6
+      internalID: 1373082598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a2_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 297
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e34074cbfd625934e8a170dc05cc9726
+      internalID: -1284084865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 238
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 667e0276b0fe9194daa195443a674cdf
+      internalID: 2078782463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a3_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 238
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17ec039ea2b6ea942ae90ee3288c0503
+      internalID: 2041880695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a3_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 238
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c09180ca398be3a40865a6ad11c51920
+      internalID: -1179126154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a3_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 238
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55062a92b7cdcd84a813072e15f46088
+      internalID: 782697049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a3_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 238
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fd58689f64037e448712af419045a7c
+      internalID: -1443285473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a3_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 238
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 324f487067dc66f40a63d5780a3ff8e8
+      internalID: 2068145049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a3_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 238
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e3d6069c5d96644ad1af3cd8b444df
+      internalID: 595837847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_a3_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 238
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7c9206c4b9266349915d94494acde9e
+      internalID: -1933654366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 179
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a52ec18226d99dd4ca83078979190df3
+      internalID: 936010875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b0_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 179
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 168d4ec160ebdd145871c2770eca40e9
+      internalID: 1245188738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b0_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 179
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82483488828a712459571b2b177e49ea
+      internalID: -1826326720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b0_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 179
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c22e2bfa89cb5d4a86af339efa91d6c
+      internalID: -649499559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b0_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 179
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dc6136253797b548af707071e189dfb
+      internalID: -1592103445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b0_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 179
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 848e71e1b2bf3f2439219af64f036e2d
+      internalID: 1141995728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b0_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 179
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e686ef51fc92db54a85d2f5519bb0951
+      internalID: -382004654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b0_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 179
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adcab1fbb593a2242a1b4db98ce1fcd4
+      internalID: -706998813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e5b0e534a9c2ea40948ee94617e6d8b
+      internalID: -1001138174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b1_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 120
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaef61458caf53e45bc96c02d9783534
+      internalID: 1429472246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b1_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 120
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9105ad1d425d2e49b32748757622acb
+      internalID: -78898319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b1_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 120
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b03cd250f456e04cb548099092e8f9c
+      internalID: 281752153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b1_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 120
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98947a78e028ad84e87ebf0359fe3935
+      internalID: 1491862120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b1_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 120
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c25bcd30e5dcd429bbb0f4ea6f9e32
+      internalID: 159901476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b1_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 120
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e6aedd57057034ca094a7575f839f4
+      internalID: 690068928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b1_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 120
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21ef1f8364df85746bcf1c43080dc09c
+      internalID: 527229186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 61
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb73b8dc65ccc844b86adf7fae99c1f4
+      internalID: 1874825160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b2_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 61
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 046ae54b30970d54ca0f4c46f3a91d87
+      internalID: 1104026992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b2_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 61
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1db71bb683d72cc428f1be64dacaf043
+      internalID: 2140097706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b2_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 61
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47d099e5a2d632340b07623b2bdbc0a2
+      internalID: -104320324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b2_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 61
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 981543a9b2a59f942a91914a7c5207c7
+      internalID: -1632008749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b2_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 61
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e86385eccb05d94ca084323b8d2895a
+      internalID: -1853452465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b2_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 61
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9572f00a029d854ead2ad518a32d71b
+      internalID: 198178038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b2_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 61
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c5d0858c2910d4694cf5e140295bbc
+      internalID: 767565801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb1501aa4ff71dd46b43858b1844c30c
+      internalID: -1746736312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b3_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 2
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d2e2e70372bf7640897a66d3addb928
+      internalID: -1304391658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b3_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 2
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b789644e3dab8e94a88e0ffbe3d448b3
+      internalID: 400335168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b3_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ada22c75476f5e4abeed843ae7ec37f
+      internalID: 538081568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b3_4
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60721cd99d7cc94419e62d17216138a3
+      internalID: 979060064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b3_5
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 2
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd39d5c008b652418a0bc65269ee03d
+      internalID: 918890879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b3_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 2
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b64b5fda78486e549b8630f3fdcf6e5f
+      internalID: 597988194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heroine_runaim_b3_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 2
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 241a675df2de9344f93733c6feb8c7e8
+      internalID: -125717767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 69955715a68619f44aff3bce1cddfc86
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      heroine_aimstand_a_0: -1018200531
+      heroine_aimstand_a_1: 6568790
+      heroine_aimstand_a_2: 553547439
+      heroine_aimstand_a_3: -1038596538
+      heroine_aimstand_a_4: 1616152406
+      heroine_aimstand_a_5: 51047960
+      heroine_aimstand_b_0: 1658565562
+      heroine_aimstand_b_1: -1272471931
+      heroine_aimstand_b_2: -282398675
+      heroine_aimstand_b_3: -723475819
+      heroine_aimstand_b_4: 1812393469
+      heroine_aimstand_b_5: -2105556132
+      heroine_crouch_l: -296408974
+      heroine_crouch_r: -1520631944
+      heroine_hurt_l: -226909959
+      heroine_hurt_r: 1061194420
+      heroine_jump_l: 923378171
+      heroine_jump_r: 1702693590
+      heroine_run_l_0: 135033823
+      heroine_run_l_1: -1584407823
+      heroine_run_l_2: 1520862213
+      heroine_run_l_3: 1281520772
+      heroine_run_l_4: -2003200698
+      heroine_run_l_5: 2095054009
+      heroine_run_l_6: -1761917899
+      heroine_run_l_7: -1945535922
+      heroine_run_r_0: -1263153387
+      heroine_run_r_1: -1487016530
+      heroine_run_r_2: -1574892901
+      heroine_run_r_3: -2112628924
+      heroine_run_r_4: 726528158
+      heroine_run_r_5: -452776419
+      heroine_run_r_6: -1034141187
+      heroine_run_r_7: -206026748
+      heroine_runaim_a0_0: 1289421725
+      heroine_runaim_a0_1: -2019457724
+      heroine_runaim_a0_2: 1273879719
+      heroine_runaim_a0_3: -2101869792
+      heroine_runaim_a0_4: 407951315
+      heroine_runaim_a0_5: 1629772954
+      heroine_runaim_a0_6: -219928476
+      heroine_runaim_a0_7: 1936319104
+      heroine_runaim_a1_0: 1825456371
+      heroine_runaim_a1_1: 741827844
+      heroine_runaim_a1_2: 1142283939
+      heroine_runaim_a1_3: 898818402
+      heroine_runaim_a1_4: -1466583997
+      heroine_runaim_a1_5: -996237761
+      heroine_runaim_a1_6: -1365904270
+      heroine_runaim_a1_7: -653473054
+      heroine_runaim_a2_0: -1986997613
+      heroine_runaim_a2_1: 517414315
+      heroine_runaim_a2_2: -1413763948
+      heroine_runaim_a2_3: -326533938
+      heroine_runaim_a2_4: -1716234221
+      heroine_runaim_a2_5: -1493029612
+      heroine_runaim_a2_6: 1373082598
+      heroine_runaim_a2_7: -1284084865
+      heroine_runaim_a3_0: 2078782463
+      heroine_runaim_a3_1: 2041880695
+      heroine_runaim_a3_2: -1179126154
+      heroine_runaim_a3_3: 782697049
+      heroine_runaim_a3_4: -1443285473
+      heroine_runaim_a3_5: 2068145049
+      heroine_runaim_a3_6: 595837847
+      heroine_runaim_a3_7: -1933654366
+      heroine_runaim_b0_0: 936010875
+      heroine_runaim_b0_1: 1245188738
+      heroine_runaim_b0_2: -1826326720
+      heroine_runaim_b0_3: -649499559
+      heroine_runaim_b0_4: -1592103445
+      heroine_runaim_b0_5: 1141995728
+      heroine_runaim_b0_6: -382004654
+      heroine_runaim_b0_7: -706998813
+      heroine_runaim_b1_0: -1001138174
+      heroine_runaim_b1_1: 1429472246
+      heroine_runaim_b1_2: -78898319
+      heroine_runaim_b1_3: 281752153
+      heroine_runaim_b1_4: 1491862120
+      heroine_runaim_b1_5: 159901476
+      heroine_runaim_b1_6: 690068928
+      heroine_runaim_b1_7: 527229186
+      heroine_runaim_b2_0: 1874825160
+      heroine_runaim_b2_1: 1104026992
+      heroine_runaim_b2_2: 2140097706
+      heroine_runaim_b2_3: -104320324
+      heroine_runaim_b2_4: -1632008749
+      heroine_runaim_b2_5: -1853452465
+      heroine_runaim_b2_6: 198178038
+      heroine_runaim_b2_7: 767565801
+      heroine_runaim_b3_0: -1746736312
+      heroine_runaim_b3_1: -1304391658
+      heroine_runaim_b3_2: 400335168
+      heroine_runaim_b3_3: 538081568
+      heroine_runaim_b3_4: 979060064
+      heroine_runaim_b3_5: 918890879
+      heroine_runaim_b3_6: 597988194
+      heroine_runaim_b3_7: -125717767
+      heroine_stand_l: -116694944
+      heroine_stand_r: 579438231
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

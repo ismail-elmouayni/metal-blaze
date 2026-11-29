@@ -1,0 +1,1288 @@
+{
+ "sheets": [
+  {
+   "sheet": "Assets/_Project/Art/Sprites/Characters/Heroine.png",
+   "ppu": 32,
+   "sprites": [
+    {
+     "name": "heroine_stand_r",
+     "x": 0,
+     "y": 0,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_crouch_r",
+     "x": 52,
+     "y": 0,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_jump_r",
+     "x": 104,
+     "y": 0,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_stand_l",
+     "x": 0,
+     "y": 52,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_crouch_l",
+     "x": 52,
+     "y": 52,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_jump_l",
+     "x": 104,
+     "y": 52,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_hurt_r",
+     "x": 0,
+     "y": 104,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_hurt_l",
+     "x": 0,
+     "y": 156,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_r_0",
+     "x": 0,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_r_1",
+     "x": 52,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_r_2",
+     "x": 104,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_r_3",
+     "x": 156,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_r_4",
+     "x": 208,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_r_5",
+     "x": 260,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_r_6",
+     "x": 312,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_r_7",
+     "x": 364,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_l_0",
+     "x": 0,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_l_1",
+     "x": 52,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_l_2",
+     "x": 104,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_l_3",
+     "x": 156,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_l_4",
+     "x": 208,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_l_5",
+     "x": 260,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_l_6",
+     "x": 312,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_run_l_7",
+     "x": 364,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_a_0",
+     "x": 0,
+     "y": 312,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_a_1",
+     "x": 52,
+     "y": 312,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_a_2",
+     "x": 104,
+     "y": 312,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_a_3",
+     "x": 156,
+     "y": 312,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_a_4",
+     "x": 208,
+     "y": 312,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_a_5",
+     "x": 260,
+     "y": 312,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_b_0",
+     "x": 0,
+     "y": 371,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_b_1",
+     "x": 52,
+     "y": 371,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_b_2",
+     "x": 104,
+     "y": 371,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_b_3",
+     "x": 156,
+     "y": 371,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_b_4",
+     "x": 208,
+     "y": 371,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_aimstand_b_5",
+     "x": 260,
+     "y": 371,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a0_0",
+     "x": 0,
+     "y": 430,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a0_1",
+     "x": 52,
+     "y": 430,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a0_2",
+     "x": 104,
+     "y": 430,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a0_3",
+     "x": 156,
+     "y": 430,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a0_4",
+     "x": 208,
+     "y": 430,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a0_5",
+     "x": 260,
+     "y": 430,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a0_6",
+     "x": 312,
+     "y": 430,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a0_7",
+     "x": 364,
+     "y": 430,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a1_0",
+     "x": 0,
+     "y": 489,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a1_1",
+     "x": 52,
+     "y": 489,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a1_2",
+     "x": 104,
+     "y": 489,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a1_3",
+     "x": 156,
+     "y": 489,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a1_4",
+     "x": 208,
+     "y": 489,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a1_5",
+     "x": 260,
+     "y": 489,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a1_6",
+     "x": 312,
+     "y": 489,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a1_7",
+     "x": 364,
+     "y": 489,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a2_0",
+     "x": 0,
+     "y": 548,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a2_1",
+     "x": 52,
+     "y": 548,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a2_2",
+     "x": 104,
+     "y": 548,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a2_3",
+     "x": 156,
+     "y": 548,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a2_4",
+     "x": 208,
+     "y": 548,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a2_5",
+     "x": 260,
+     "y": 548,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a2_6",
+     "x": 312,
+     "y": 548,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a2_7",
+     "x": 364,
+     "y": 548,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a3_0",
+     "x": 0,
+     "y": 607,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a3_1",
+     "x": 52,
+     "y": 607,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a3_2",
+     "x": 104,
+     "y": 607,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a3_3",
+     "x": 156,
+     "y": 607,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a3_4",
+     "x": 208,
+     "y": 607,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a3_5",
+     "x": 260,
+     "y": 607,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a3_6",
+     "x": 312,
+     "y": 607,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_a3_7",
+     "x": 364,
+     "y": 607,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b0_0",
+     "x": 0,
+     "y": 666,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b0_1",
+     "x": 52,
+     "y": 666,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b0_2",
+     "x": 104,
+     "y": 666,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b0_3",
+     "x": 156,
+     "y": 666,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b0_4",
+     "x": 208,
+     "y": 666,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b0_5",
+     "x": 260,
+     "y": 666,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b0_6",
+     "x": 312,
+     "y": 666,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b0_7",
+     "x": 364,
+     "y": 666,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b1_0",
+     "x": 0,
+     "y": 725,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b1_1",
+     "x": 52,
+     "y": 725,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b1_2",
+     "x": 104,
+     "y": 725,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b1_3",
+     "x": 156,
+     "y": 725,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b1_4",
+     "x": 208,
+     "y": 725,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b1_5",
+     "x": 260,
+     "y": 725,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b1_6",
+     "x": 312,
+     "y": 725,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b1_7",
+     "x": 364,
+     "y": 725,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b2_0",
+     "x": 0,
+     "y": 784,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b2_1",
+     "x": 52,
+     "y": 784,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b2_2",
+     "x": 104,
+     "y": 784,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b2_3",
+     "x": 156,
+     "y": 784,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b2_4",
+     "x": 208,
+     "y": 784,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b2_5",
+     "x": 260,
+     "y": 784,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b2_6",
+     "x": 312,
+     "y": 784,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b2_7",
+     "x": 364,
+     "y": 784,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b3_0",
+     "x": 0,
+     "y": 843,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b3_1",
+     "x": 52,
+     "y": 843,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b3_2",
+     "x": 104,
+     "y": 843,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b3_3",
+     "x": 156,
+     "y": 843,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b3_4",
+     "x": 208,
+     "y": 843,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b3_5",
+     "x": 260,
+     "y": 843,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b3_6",
+     "x": 312,
+     "y": 843,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "heroine_runaim_b3_7",
+     "x": 364,
+     "y": 843,
+     "w": 50,
+     "h": 57,
+     "px": 0.5,
+     "py": 0.0
+    }
+   ]
+  },
+  {
+   "sheet": "Assets/_Project/Art/Sprites/Characters/Grunt_Legion.png",
+   "ppu": 32,
+   "sprites": [
+    {
+     "name": "grunt_stand_r",
+     "x": 0,
+     "y": 0,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_crouch_r",
+     "x": 52,
+     "y": 0,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_jump_r",
+     "x": 104,
+     "y": 0,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_stand_l",
+     "x": 0,
+     "y": 52,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_crouch_l",
+     "x": 52,
+     "y": 52,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_jump_l",
+     "x": 104,
+     "y": 52,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_hurt_r",
+     "x": 0,
+     "y": 104,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_hurt_l",
+     "x": 0,
+     "y": 156,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_r_0",
+     "x": 0,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_r_1",
+     "x": 52,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_r_2",
+     "x": 104,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_r_3",
+     "x": 156,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_r_4",
+     "x": 208,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_r_5",
+     "x": 260,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_r_6",
+     "x": 312,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_r_7",
+     "x": 364,
+     "y": 208,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_l_0",
+     "x": 0,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_l_1",
+     "x": 52,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_l_2",
+     "x": 104,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_l_3",
+     "x": 156,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_l_4",
+     "x": 208,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_l_5",
+     "x": 260,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_l_6",
+     "x": 312,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    },
+    {
+     "name": "grunt_run_l_7",
+     "x": 364,
+     "y": 260,
+     "w": 50,
+     "h": 50,
+     "px": 0.5,
+     "py": 0.0
+    }
+   ]
+  },
+  {
+   "sheet": "Assets/_Project/Art/Sprites/Characters/Mech_Legion.png",
+   "ppu": 32,
+   "sprites": [
+    {
+     "name": "mechlegion_stand_l",
+     "x": 0,
+     "y": 0,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechlegion_stand_r",
+     "x": 142,
+     "y": 0,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechlegion_shoot_l0",
+     "x": 0,
+     "y": 111,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechlegion_shoot_l1",
+     "x": 142,
+     "y": 111,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechlegion_shoot_r0",
+     "x": 284,
+     "y": 111,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechlegion_shoot_r1",
+     "x": 426,
+     "y": 111,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechlegion_jump_l",
+     "x": 0,
+     "y": 222,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0275
+    },
+    {
+     "name": "mechlegion_jump_r",
+     "x": 142,
+     "y": 222,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0275
+    }
+   ]
+  },
+  {
+   "sheet": "Assets/_Project/Art/Sprites/Characters/Mech_Heroine.png",
+   "ppu": 32,
+   "sprites": [
+    {
+     "name": "mechhero_stand_l",
+     "x": 0,
+     "y": 0,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechhero_stand_r",
+     "x": 142,
+     "y": 0,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechhero_shoot_l0",
+     "x": 0,
+     "y": 111,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechhero_shoot_l1",
+     "x": 142,
+     "y": 111,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechhero_shoot_r0",
+     "x": 284,
+     "y": 111,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechhero_shoot_r1",
+     "x": 426,
+     "y": 111,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0092
+    },
+    {
+     "name": "mechhero_jump_l",
+     "x": 0,
+     "y": 222,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0275
+    },
+    {
+     "name": "mechhero_jump_r",
+     "x": 142,
+     "y": 222,
+     "w": 140,
+     "h": 109,
+     "px": 0.5,
+     "py": 0.0275
+    }
+   ]
+  }
+ ]
+}

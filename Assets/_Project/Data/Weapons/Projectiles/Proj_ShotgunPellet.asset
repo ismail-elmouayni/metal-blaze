@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 635f7f8d618958b46ac3c22c25eec5b5, type: 3}
+  m_Name: Proj_ShotgunPellet
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Weapons.ProjectileData
+  prefab: {fileID: 3173553142047630763, guid: 874b6e39c383d8a4f80d6bc2c6748531, type: 3}
+  damage: 1
+  speed: 16
+  maxRange: 6
+  radius: 0.08
+  gravity: 0
+  pierceCount: 1
+  maxBounces: 0
+  restitution: 0.45
+  fuseAfterBounce: 0.6
+  lifetime: 0
+  hitMask:
+    serializedVersion: 2
+    m_Bits: 6720
+  explosion: {fileID: 0}
+  explodeOnTimeout: 0
+  spin: 0
+  impactVfx: {fileID: 5373546930446738725, guid: 8534aba4a4481534ca9602cf134850d5, type: 3}
+  impactCue: {fileID: 0}

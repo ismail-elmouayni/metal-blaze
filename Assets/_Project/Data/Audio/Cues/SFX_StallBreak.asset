@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74c229dfbed5629468bd8b64a3914ff2, type: 3}
+  m_Name: SFX_StallBreak
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Audio.AudioCue
+  clips:
+  - {fileID: 8300000, guid: dab2729c7e0c44042af404548dec4ee3, type: 3}
+  - {fileID: 8300000, guid: 08318d445ba4a534fb57131f38bea32a, type: 3}
+  - {fileID: 8300000, guid: 2176cfe28ca5fc84f9eaca19a2f09dee, type: 3}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
+  loop: 0
+  category: 0
+  minInterval: 0.03

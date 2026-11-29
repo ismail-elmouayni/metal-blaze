@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 635f7f8d618958b46ac3c22c25eec5b5, type: 3}
+  m_Name: Proj_BossShell
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Weapons.ProjectileData
+  prefab: {fileID: 9194831712318641888, guid: c72a41352a08e2844b1e2293193f7b56, type: 3}
+  damage: 0
+  speed: 0
+  maxRange: 0
+  radius: 0.08
+  gravity: 20
+  pierceCount: 0
+  maxBounces: 0
+  restitution: 0.45
+  fuseAfterBounce: 0.6
+  lifetime: 4
+  hitMask:
+    serializedVersion: 2
+    m_Bits: 320
+  explosion: {fileID: 11400000, guid: 24728ebb7be9ece44986aedc80051103, type: 2}
+  explodeOnTimeout: 1
+  spin: 0
+  impactVfx: {fileID: 0}
+  impactCue: {fileID: 0}

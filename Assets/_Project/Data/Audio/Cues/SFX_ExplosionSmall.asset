@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74c229dfbed5629468bd8b64a3914ff2, type: 3}
+  m_Name: SFX_ExplosionSmall
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Audio.AudioCue
+  clips:
+  - {fileID: 8300000, guid: df43bca1fe291b74abf9bcdf2e2a5553, type: 3}
+  - {fileID: 8300000, guid: fac83d9aa3f65894e97eb23caad1e075, type: 3}
+  - {fileID: 8300000, guid: 95f6548ad188827478bdb15d6717afdb, type: 3}
+  volume: 0.75
+  pitchRange: {x: 0.95, y: 1.05}
+  loop: 0
+  category: 0
+  minInterval: 0.03

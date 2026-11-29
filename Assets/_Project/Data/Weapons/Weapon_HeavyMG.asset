@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aab968042914f304aa23fbd755d6d00b, type: 3}
+  m_Name: Weapon_HeavyMG
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Weapons.WeaponData
+  displayName: HEAVY MACHINE GUN
+  announcerCue: {fileID: 11400000, guid: a79b2cccf3ff65845a3fce8a4211798f, type: 2}
+  hudIcon: {fileID: 0}
+  projectile: {fileID: 11400000, guid: 405f3cf568f6e7340b7482b8aed79e46, type: 2}
+  fireRate: 12
+  pelletCount: 1
+  spreadDegrees: 2
+  spreadMode: 1
+  infiniteAmmo: 0
+  pickupAmmo: 200
+  maxAmmo: 300
+  fireCue: {fileID: 11400000, guid: bcdd643e10c65334187c8d59cba3ec30, type: 2}
+  muzzleFlashPrefab: {fileID: 7996308049858558746, guid: fa8329cce94468a4299bacf156281135, type: 3}
+  ejectsCasing: 1
+  casingPrefab: {fileID: 7903220408448079052, guid: ae4c5e01ebc9bc44ebafe8ecfe892937, type: 3}

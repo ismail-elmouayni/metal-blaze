@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2a64c97f862aaf4f84adb04fa0b63d6, type: 3}
+  m_Name: GameRules
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Game.GameRules
+  startLives: 3
+  continues: 3
+  continueSeconds: 10
+  maxLiveEnemies: 8
+  minSpawnDistance: 3
+  offscreenMargin: 1
+  missionBanner: 2.5
+  goBanner: 0.8
+  bossDefeatFreeze: 1.5
+  missionCompleteBanner: 2
+  tallyLineInterval: 0.6
+  highScoreCapacity: 5
+  highScoreShowSeconds: 6
+  pauseDuck: 0.3
+  gameOverSeconds: 3
+  playerDownSeconds: 1.2
+  titleSceneName: Title
+  titleMusic: {fileID: 11400000, guid: b97756c6ae8f1c145acf47e3a8286957, type: 2}
+  resultsMusic: {fileID: 11400000, guid: b725d44caaf711446adb7feac4e709ef, type: 2}

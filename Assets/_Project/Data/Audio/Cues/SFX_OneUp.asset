@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74c229dfbed5629468bd8b64a3914ff2, type: 3}
+  m_Name: SFX_OneUp
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Audio.AudioCue
+  clips:
+  - {fileID: 8300000, guid: ae9bc3d296aa8f34abe0e98437aa3d5f, type: 3}
+  - {fileID: 8300000, guid: b7bf14bd5788ef54092bd16896a1fb3c, type: 3}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
+  loop: 0
+  category: 0
+  minInterval: 0.03

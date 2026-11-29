@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3323e2b76bb6a134699f2402dc21fd70, type: 3}
+  m_Name: PoolPrewarm_Stage1
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Core.PoolPrewarmData
+  entries:
+  - prefab: {fileID: 1649762483672188361, guid: 4624c7ad366b1c2458a032f5f6827cfe, type: 3}
+    prewarm: 48
+    max: 128
+  - prefab: {fileID: 3173553142047630763, guid: 874b6e39c383d8a4f80d6bc2c6748531, type: 3}
+    prewarm: 20
+    max: 60
+  - prefab: {fileID: 4486536951196402154, guid: 1f42ec272475ab746b73eeaa5062cf89, type: 3}
+    prewarm: 6
+    max: 16
+  - prefab: {fileID: 422993460457938230, guid: b61e79e909210c345af0c7992ac280f3, type: 3}
+    prewarm: 6
+    max: 12
+  - prefab: {fileID: 1426186834756857974, guid: bd86a1dbfef41584eaa4f2ea73d1dff5, type: 3}
+    prewarm: 32
+    max: 96
+  - prefab: {fileID: 4942006682360402553, guid: a3e8adae12a09fe4c9006fb8bae79250, type: 3}
+    prewarm: 6
+    max: 12
+  - prefab: {fileID: 9194831712318641888, guid: c72a41352a08e2844b1e2293193f7b56, type: 3}
+    prewarm: 6
+    max: 12
+  - prefab: {fileID: 745813311030774817, guid: 2963caf03b3413544a7d64a8741ebd7e, type: 3}
+    prewarm: 12
+    max: 24
+  - prefab: {fileID: 158764541954713509, guid: 7ba1133dfbcfe1447ab0d7102b4288b7, type: 3}
+    prewarm: 4
+    max: 8
+  - prefab: {fileID: 7996308049858558746, guid: fa8329cce94468a4299bacf156281135, type: 3}
+    prewarm: 8
+    max: 16
+  - prefab: {fileID: 7903220408448079052, guid: ae4c5e01ebc9bc44ebafe8ecfe892937, type: 3}
+    prewarm: 24
+    max: 64
+  - prefab: {fileID: 5373546930446738725, guid: 8534aba4a4481534ca9602cf134850d5, type: 3}
+    prewarm: 16
+    max: 32
+  - prefab: {fileID: 6682936754180966485, guid: 6eedf4ba021cbfc4194ffabe99ac537b, type: 3}
+    prewarm: 4
+    max: 8
+  - prefab: {fileID: 48483021998562387, guid: 74b17b6b52508ee4eb3282f14f2fa1c1, type: 3}
+    prewarm: 6
+    max: 12
+  - prefab: {fileID: 6221655097867000774, guid: 0e335c8915809af44b5b03626acea116, type: 3}
+    prewarm: 4
+    max: 8
+  - prefab: {fileID: 6305120387032431659, guid: 511f3fa77a6998c43bfb486fa26843dd, type: 3}
+    prewarm: 8
+    max: 16
+  - prefab: {fileID: 5209755325619918686, guid: 0f2e483dac5e72843ac3179da3d08776, type: 3}
+    prewarm: 12
+    max: 24
+  - prefab: {fileID: 8347619295411590623, guid: d60dc013c88e0ce4f98b6a150bee23bb, type: 3}
+    prewarm: 8
+    max: 12
+  - prefab: {fileID: 504423994188391764, guid: 8c3031a85fae6114f942d2d8215c7ef8, type: 3}
+    prewarm: 3
+    max: 5
+  - prefab: {fileID: 3008305202295792774, guid: 500857ed2e6af384282d7d10d10ae040, type: 3}
+    prewarm: 2
+    max: 3

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c6253e7e603c64690adc4a2c090719, type: 3}
+  m_Name: Enemy_GatlingCart
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Enemies.GatlingCartData
+  displayName: Gatling Cart
+  prefab: {fileID: 3008305202295792774, guid: 500857ed2e6af384282d7d10d10ae040, type: 3}
+  maxHp: 10
+  moveSpeed: 0
+  score: 500
+  deathVariants: 1
+  corpseSeconds: 1.5
+  hitStopOnKill: 0.04
+  deathCue: {fileID: 11400000, guid: 0aa7b4c563757b849a704415ae573ae3, type: 2}
+  visualOverride: {fileID: 0}
+  telegraph: 1
+  cooldown: 2.5
+  deathExplosion: {fileID: 11400000, guid: be0de5e5ad62c9c46857f75161c981a8, type: 2}
+  aggroRange: 12
+  volleys: 3
+  volleyDuration: 0.5
+  shotsPerSecond: 8
+  volleyGap: 0.3
+  bullet: {fileID: 11400000, guid: 60c4203082b4a9340b318db1e0795a82, type: 2}
+  muzzle: {x: 1, y: 0.8}

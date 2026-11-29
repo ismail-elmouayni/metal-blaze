@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9c605c5347fd2b4d94e772848fc5fb3, type: 3}
+  m_Name: Expl_Grenade
+  m_EditorClassIdentifier: MetalSlugX.Runtime::MetalSlugX.Weapons.ExplosionData
+  damage: 5
+  radius: 2
+  damageMask:
+    serializedVersion: 2
+    m_Bits: 4608
+  shake: {x: 0.15, y: 0.1}
+  hitStop: 0
+  vfxPrefab: {fileID: 745813311030774817, guid: 2963caf03b3413544a7d64a8741ebd7e, type: 3}
+  vfxDuration: 0.5
+  cue: {fileID: 11400000, guid: 1bbf89e468564db40b54af13aac01a59, type: 2}

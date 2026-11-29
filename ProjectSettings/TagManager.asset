@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -11,16 +11,16 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Ground
+  - Platform
+  - Player
+  - Enemy
+  - Pickup
+  - Prisoner
+  - Destructible
+  - LevelTrigger
+  - Body
+  - Projectile
   - 
   - 
   - 
@@ -41,3 +41,39 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Sky
+    uniqueID: 800466646
+    locked: 0
+  - name: ParallaxFar
+    uniqueID: 548426159
+    locked: 0
+  - name: ParallaxMid
+    uniqueID: 1193262008
+    locked: 0
+  - name: LevelBack
+    uniqueID: 398179434
+    locked: 0
+  - name: Level
+    uniqueID: 1096112509
+    locked: 0
+  - name: Props
+    uniqueID: 1504818033
+    locked: 0
+  - name: Characters
+    uniqueID: 2087645945
+    locked: 0
+  - name: Projectiles
+    uniqueID: 263044971
+    locked: 0
+  - name: VFX
+    uniqueID: 219262143
+    locked: 0
+  - name: Foreground
+    uniqueID: 1500198624
+    locked: 0
+  - name: UIWorld
+    uniqueID: 844234609
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []

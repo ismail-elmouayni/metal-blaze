@@ -1,0 +1,30 @@
+{
+ "sheets": [
+  {
+   "sheet": "Assets/ThirdParty/OGA_LPCAdobeTown/adobe-2.png",
+   "ppu": 32,
+   "sprites": [
+    {"name": "adobe_wall_cream_tall",   "x": 0,   "y": 0,   "w": 96,  "h": 160, "px": 0.5, "py": 0.0},
+    {"name": "adobe_wall_windows",      "x": 96,  "y": 0,   "w": 64,  "h": 64,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_wall_pink_top",     "x": 160, "y": 0,   "w": 96,  "h": 64,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_wall_brick_pink",   "x": 160, "y": 64,  "w": 96,  "h": 96,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_window_shutters_a", "x": 256, "y": 0,   "w": 96,  "h": 64,  "px": 0.5, "py": 0.5},
+    {"name": "adobe_window_shutters_b", "x": 352, "y": 0,   "w": 96,  "h": 64,  "px": 0.5, "py": 0.5},
+    {"name": "adobe_band_cream",        "x": 256, "y": 64,  "w": 96,  "h": 32,  "px": 0.5, "py": 0.5},
+    {"name": "adobe_doorway",           "x": 96,  "y": 64,  "w": 64,  "h": 96,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_dome",              "x": 0,   "y": 160, "w": 128, "h": 96,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_pergola_slats",     "x": 192, "y": 160, "w": 96,  "h": 128, "px": 0.5, "py": 0.0},
+    {"name": "adobe_stall_awning_a",    "x": 288, "y": 152, "w": 96,  "h": 136, "px": 0.5, "py": 0.0},
+    {"name": "adobe_stall_awning_b",    "x": 396, "y": 164, "w": 104, "h": 112, "px": 0.5, "py": 0.0},
+    {"name": "adobe_awning_small",      "x": 140, "y": 180, "w": 44,  "h": 76,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_pediment",          "x": 320, "y": 288, "w": 128, "h": 64,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_stairs_flat",       "x": 448, "y": 64,  "w": 64,  "h": 64,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_colonnade",         "x": 352, "y": 352, "w": 96,  "h": 128, "px": 0.5, "py": 0.0},
+    {"name": "adobe_arch_a",            "x": 96,  "y": 384, "w": 64,  "h": 64,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_arch_brick",        "x": 192, "y": 384, "w": 64,  "h": 64,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_arch_low_a",        "x": 96,  "y": 448, "w": 64,  "h": 32,  "px": 0.5, "py": 0.0},
+    {"name": "adobe_arch_low_brick",    "x": 192, "y": 448, "w": 64,  "h": 32,  "px": 0.5, "py": 0.0}
+  ]
+ }
+ ]
+}
