@@ -60,7 +60,7 @@ MonoBehaviour:
   animator: {fileID: 289118086012401354}
   rig: {fileID: 5093741661482640144}
   telegraphIcon: {fileID: 0}
-  overrideController: {fileID: 0}
+  overrideController: {fileID: 22100000, guid: d78fdcadddd59a344b019686af92c7b1, type: 2}
 --- !u!50 &7172498274192164888
 Rigidbody2D:
   serializedVersion: 5
@@ -555,7 +555,7 @@ SpriteRenderer:
   m_SortingLayer: 7
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 579438231, guid: 631b040d3ee95f4428d4a13249bcc877, type: 3}
+  m_Sprite: {fileID: -2048422316, guid: 2fd8200a6780fdc4ebd40947446a01f5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -576,7 +576,7 @@ Animator:
   m_GameObject: {fileID: 8595665849804173180}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: e7770d22031ded4488ea39c77a94625d, type: 2}
+  m_Controller: {fileID: 22100000, guid: d78fdcadddd59a344b019686af92c7b1, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0

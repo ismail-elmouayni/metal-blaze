@@ -12,6 +12,8 @@ namespace MetalSlugX.Core
         [SerializeField] private AnimatorOverrideController overrideController;
 
         private readonly HashSet<int> _params = new HashSet<int>();
+        private bool _hasLocomotionSample;
+        private bool _wasGrounded;
 
         public Transform Rig => rig;
 
@@ -49,6 +51,11 @@ namespace MetalSlugX.Core
 
         public void SetLocomotion(float speed, bool grounded, float verticalSpeed)
         {
+            if (_hasLocomotionSample && grounded && !_wasGrounded && Has(AnimParams.Land))
+                animator.SetTrigger(AnimParams.Land);
+            if (!grounded && Has(AnimParams.Land)) animator.ResetTrigger(AnimParams.Land);
+            _hasLocomotionSample = true;
+            _wasGrounded = grounded;
             if (Has(AnimParams.Speed)) animator.SetFloat(AnimParams.Speed, speed);
             if (Has(AnimParams.Grounded)) animator.SetBool(AnimParams.Grounded, grounded);
             if (Has(AnimParams.VelocityY)) animator.SetFloat(AnimParams.VelocityY, verticalSpeed);
@@ -84,6 +91,7 @@ namespace MetalSlugX.Core
 
         public void ResetView()
         {
+            _hasLocomotionSample = false;
             if (animator != null && animator.runtimeAnimatorController != null && animator.isActiveAndEnabled) animator.Rebind();
             if (Has(AnimParams.Dead)) animator.SetBool(AnimParams.Dead, false);
             if (Has(AnimParams.Telegraph)) animator.SetBool(AnimParams.Telegraph, false);

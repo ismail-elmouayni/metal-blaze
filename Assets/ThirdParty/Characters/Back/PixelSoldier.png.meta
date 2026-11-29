@@ -1,0 +1,804 @@
+fileFormatVersion: 2
+guid: 5d1cd833faf82604f85fd8015449c8b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5757293385582116145
+    second: PixelSoldier_0
+  - first:
+      213: 9168319051782308629
+    second: PixelSoldier_1
+  - first:
+      213: -2252993081651827108
+    second: PixelSoldier_2
+  - first:
+      213: -6667905256454311369
+    second: PixelSoldier_3
+  - first:
+      213: 5111272926289956008
+    second: PixelSoldier_4
+  - first:
+      213: -562490172467759781
+    second: PixelSoldier_5
+  - first:
+      213: -1454884879787704887
+    second: PixelSoldier_6
+  - first:
+      213: -2935595995186728404
+    second: PixelSoldier_7
+  - first:
+      213: 7491761243445734250
+    second: PixelSoldier_8
+  - first:
+      213: 7738465130467440369
+    second: PixelSoldier_9
+  - first:
+      213: -637586634579962062
+    second: PixelSoldier_10
+  - first:
+      213: -450330474812775485
+    second: PixelSoldier_11
+  - first:
+      213: 3152304880502161599
+    second: PixelSoldier_12
+  - first:
+      213: 737857287185945531
+    second: PixelSoldier_13
+  - first:
+      213: -7601879942947065958
+    second: PixelSoldier_14
+  - first:
+      213: -7932705594351992048
+    second: PixelSoldier_15
+  - first:
+      213: -6878246152759092139
+    second: PixelSoldier_16
+  - first:
+      213: 576616913644055178
+    second: PixelSoldier_17
+  - first:
+      213: -2985629297222343569
+    second: PixelSoldier_18
+  - first:
+      213: -5051615239147227592
+    second: PixelSoldier_19
+  - first:
+      213: 8341711894979126755
+    second: PixelSoldier_20
+  - first:
+      213: 6997372928226612261
+    second: PixelSoldier_21
+  - first:
+      213: 595803407078635809
+    second: PixelSoldier_22
+  - first:
+      213: 7451972598588915378
+    second: PixelSoldier_23
+  - first:
+      213: -7211111503716226050
+    second: PixelSoldier_24
+  - first:
+      213: -8117147352540288019
+    second: PixelSoldier_25
+  - first:
+      213: -8548107976005450380
+    second: PixelSoldier_26
+  - first:
+      213: -8466600378879926983
+    second: PixelSoldier_27
+  - first:
+      213: -6502173212857533369
+    second: PixelSoldier_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 176
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: soldier_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1840
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.48828125, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7e76747372f7404b8647f7193b1011c
+      internalID: -2129045909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1840
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4780bfb643117f4199cab78f156bc43
+      internalID: -589185666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1840
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.40625, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd59752c1d4d2b74db12fbc9e3ef0822
+      internalID: 103745194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1840
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.40625, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c14cf776752d774f9aa22161410cfee
+      internalID: 1567819973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1840
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.36328125, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1a22a8e4a580324892d0a48d6c8f684
+      internalID: -946721088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f1d2362b3820504aa4dcefb78a5c761
+      internalID: 802397845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1472
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.44140625, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b23abb44fa7a324593e515dcf21ff8c
+      internalID: 1183198103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_07
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1472
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.42578125, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14d9203c9e255ab48b0013c78a5c06e8
+      internalID: -2035770156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1472
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.45703125, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c673e44aea9630c40bd2dd827fd6ebe9
+      internalID: -1510543195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_09
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1472
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.54296875, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ac373abcb1b7304aa575ecc68220160
+      internalID: 322232112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1104
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9da1b99f36b77448b54f2575b5b8efd
+      internalID: 1605089035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1104
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.5234375, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 490ce22038c1e0b409eb0300241e347c
+      internalID: -1563299827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1104
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.4375, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1635d7c6e39f9dc4d8ad8507792a785d
+      internalID: -1720312475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1104
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.44140625, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55683d6ae6b9d9340b523f1165342829
+      internalID: 694947185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1104
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d26bd461d12b9f4291b36080ca2c037
+      internalID: -272299929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.46484375, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ffb1e2eb9e82c843bc3e92e9d747c24
+      internalID: -1589474339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 736
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.546875, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e23ca9070a545418bc81948ad30a70
+      internalID: 1830066430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 736
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.5390625, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2b8f3dba711b724db363f88b5dd43d8
+      internalID: 906660182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 736
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.52734375, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac7bfdc0509f20141934441e99805586
+      internalID: 1262387867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 736
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.48046875, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a6d86ea6a55a404081580503525235d
+      internalID: 519709093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 368
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2e7f37c3c5f90d4384ea8a163ad7757
+      internalID: 93021509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 368
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cafb92a496e4c9499a221fe6cd36125
+      internalID: 933029550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 368
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aabc626f86c11af46896cccdf0065294
+      internalID: 2132179451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 368
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8250737b0e1b5549bb9135128c9a0d7
+      internalID: 1763335263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 368
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7b240a163a423499084aa13434c8b4
+      internalID: 525362131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soldier_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 368
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10326087}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8c9c96f63467e040a7a8ea0b05a75dd
+      internalID: -519512292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8bfd2bb52b91806469a2144ba26e21b4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      soldier_00: -2129045909
+      soldier_01: -589185666
+      soldier_02: 103745194
+      soldier_03: 1567819973
+      soldier_04: -946721088
+      soldier_05: 802397845
+      soldier_06: 1183198103
+      soldier_07: -2035770156
+      soldier_08: -1510543195
+      soldier_09: 322232112
+      soldier_10: 1605089035
+      soldier_11: -1563299827
+      soldier_12: -1720312475
+      soldier_13: 694947185
+      soldier_14: -272299929
+      soldier_15: -1589474339
+      soldier_16: 1830066430
+      soldier_17: 906660182
+      soldier_18: 1262387867
+      soldier_19: 519709093
+      soldier_20: 93021509
+      soldier_21: 933029550
+      soldier_22: 2132179451
+      soldier_23: 1763335263
+      soldier_24: 525362131
+      soldier_25: -519512292
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

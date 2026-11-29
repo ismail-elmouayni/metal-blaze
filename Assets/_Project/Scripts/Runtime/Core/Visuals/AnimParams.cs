@@ -12,6 +12,7 @@ namespace MetalSlugX.Core
         public static readonly int Fire = Animator.StringToHash("Fire");
         public static readonly int Melee = Animator.StringToHash("Melee");
         public static readonly int Throw = Animator.StringToHash("Throw");
+        public static readonly int Land = Animator.StringToHash("Land");
         public static readonly int Telegraph = Animator.StringToHash("Telegraph");
         public static readonly int Attack = Animator.StringToHash("Attack");
         public static readonly int AttackId = Animator.StringToHash("AttackId");

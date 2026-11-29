@@ -29,4 +29,4 @@ MonoBehaviour:
   meleeDuration: 0.3
   startGrenades: 10
   grenadeCap: 20
-  visualOverride: {fileID: 0}
+  visualOverride: {fileID: 22100000, guid: d78fdcadddd59a344b019686af92c7b1, type: 2}
