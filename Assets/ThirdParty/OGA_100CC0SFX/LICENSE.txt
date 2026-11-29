@@ -1,0 +1,4 @@
+100 CC0 SFX
+Artist: rubberduck
+Source: https://opengameart.org/content/100-cc0-sfx
+License: CC0 1.0

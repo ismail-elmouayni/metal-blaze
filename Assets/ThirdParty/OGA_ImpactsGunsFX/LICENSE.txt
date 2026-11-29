@@ -1,0 +1,4 @@
+Impacts/Gun/sfx (gunshots, pistols, shotguns subset)
+Artist: Eldritch Grim
+Source: https://opengameart.org/content/impactsgunsfx
+License: CC0 1.0

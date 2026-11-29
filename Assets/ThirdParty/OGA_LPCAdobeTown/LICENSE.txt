@@ -1,0 +1,6 @@
+"Adobe Town Set"
+Artist: bluecarrot16
+Based on "[LPC] Adobe Building Set" by Sharm (Lanea Zimmerman), contributor William.Thompsonj (William Thompson)
+Source: https://opengameart.org/content/lpc-adobe-town-set
+License: CC-BY 3.0 / OGA-BY 3.0 (also GPL 2/3). Used here under CC-BY 3.0 / OGA-BY 3.0.
+Attribution required: credit the artists above and link the OpenGameArt page.

@@ -1,0 +1,4 @@
+explosion 7 (100x100, 50 frames sprite sheet)
+Artist: BenHickling
+Source: https://opengameart.org/content/explosion-7
+License: CC0 1.0

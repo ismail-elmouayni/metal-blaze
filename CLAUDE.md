@@ -1,4 +1,6 @@
-# Metal Slug X – project brief
+# Metal Blitz – project brief
+
+> Repo/folder and C# namespaces keep the legacy name `MetalSlugX`; the product name is **Metal Blitz**.
 
 A 2D run-and-gun action game inspired by the classic arcade genre (Metal Slug style): side-scrolling
 missions, many weapons, vehicles, rescuable prisoners, bosses. **Original IP only** – never use ripped
@@ -18,8 +20,10 @@ SNK sprites, sounds, names or logos. Use free, properly licensed assets (see the
 ```
 Assets/_Project/
   Scripts/Runtime/   MetalSlugX.Runtime.asmdef   namespace MetalSlugX.<Feature>
-    Core/ Player/ Weapons/ Enemies/ Vehicles/ Pickups/ Level/ UI/ Audio/ Camera/
-  Scripts/Editor/    MetalSlugX.Editor.asmdef    (Editor platform only)
+    Core/ Player/ Weapons/ Enemies/ Vehicles/ Pickups/ Level/ Game/ UI/ Audio/ Camera/
+    (exceptions: Camera/ -> namespace MetalSlugX.Cameras; Editor code -> MetalSlugX.EditorTools)
+  Scripts/Editor/    MetalSlugX.Editor.asmdef    (Editor platform only; Builders/ for prefab/scene/data builders)
+  Resources/Systems.prefab                       persistent services root (only Resources asset)
   Tests/EditMode/    MetalSlugX.Tests.EditMode.asmdef
   Tests/PlayMode/    MetalSlugX.Tests.PlayMode.asmdef
   Data/              ScriptableObject configs (WeaponData, EnemyData, ...)
