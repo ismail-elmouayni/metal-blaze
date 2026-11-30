@@ -7,7 +7,7 @@ namespace MetalSlugX.Player
     [RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D))]
     public sealed class PlayerController : MonoBehaviour
     {
-        private const float EdgePadding = 0.4f;
+        private const float EdgeClearance = 0.05f;
 
         [SerializeField] private PlayerData data;
         [SerializeField] private ContactFilter2D groundFilter;
@@ -134,7 +134,8 @@ namespace MetalSlugX.Player
             if (_bounds != null)
             {
                 float x = _rb.position.x;
-                float min = _bounds.LeftEdge + EdgePadding, max = _bounds.RightEdge - EdgePadding;
+                float padding = _box.bounds.extents.x + EdgeClearance;
+                float min = _bounds.LeftEdge + padding, max = _bounds.RightEdge - padding;
                 if (x < min) { _rb.position = new Vector2(min, _rb.position.y); if (velocity.x < 0f) velocity.x = 0f; }
                 else if (x > max) { _rb.position = new Vector2(max, _rb.position.y); if (velocity.x > 0f) velocity.x = 0f; }
                 else if (x <= min + 0.05f && velocity.x < 0f) velocity.x = 0f;

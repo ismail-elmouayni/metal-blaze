@@ -77,3 +77,23 @@ Downloaded 2026-11-29.
   required for the active player visuals.
 - Regeneration also writes looping idle/aim/walk-up/run-up GIFs and contact sheets to
   `Screenshots/` for visual inspection; these previews are not imported into gameplay.
+
+## Original Stage One environment
+- User-supplied source: `Assets/_Project/Art/Sprites/Environment/Moroccan Medina Pixel Art Tileset.png`.
+  The source is preserved unchanged; no third-party license is assigned to this original artwork.
+- `python AgentScripts/PrepareMedinaTiles.py` extracts eight `Medina*.png` sprites alongside
+  the source. The composed city strip becomes a mirrored horizontal panorama; stone strips
+  use mirrored repeats as well. Opposite boundary pixels are verified equal, including the
+  vertical fill boundary, so scrolling and terrain repeats do not introduce hard seams.
+  Near-transparent atlas residue is removed; the skyline is composited over a matching sky.
+- Apply with `unity command script run --project-path . --file AgentScripts/MedinaStage.cs --entry MedinaStage.Run`.
+  The builder replaces only Stage One's scenery, terrain art and market-stall visuals.
+  Terrain colliders, platforms, checkpoints, pickups and encounter configuration are retained.
+  Imports use Point filtering, Full Rect meshes, no compression/mipmaps and 40 PPU.
+- Player, rifleman, grenadier and prisoner prefab roots are scaled to `(2,2,1)`, doubling
+  their artwork, collider geometry and child attachment offsets together. Gatling cart and
+  boss vehicle scales are unchanged. Melee queries and enemy muzzle offsets respect root
+  scale; player camera-edge clearance accounts for the physical body's actual half-width.
+  Movement speed, projectile size, jump tuning and damage are unchanged.
+- After rebuilding base prefabs/scenes or running `ArtPass.Stage`, re-run `MedinaStage.Run`
+  to restore this environment and character sizing. The title scene is not restyled.

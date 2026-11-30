@@ -10,6 +10,58 @@ using UnityEngine.SceneManagement;
 
 namespace MetalSlugX.Tests.EditMode.Content
 {
+    public sealed class MedinaEnvironmentAssetTests
+    {
+        [TestCase("MedinaPanorama", false)]
+        [TestCase("MedinaStoneTop", false)]
+        [TestCase("MedinaStoneFill", true)]
+        public void RepeatingArtwork_HasMatchingBoundaryPixels(string name, bool vertical)
+        {
+            var image = new Texture2D(2, 2);
+            try
+            {
+                Assert.That(image.LoadImage(File.ReadAllBytes(
+                    "Assets/_Project/Art/Sprites/Environment/" + name + ".png")), Is.True);
+                var pixels = image.GetPixels32();
+                for (int y = 0; y < image.height; y++)
+                    Assert.That(pixels[y * image.width],
+                        Is.EqualTo(pixels[y * image.width + image.width - 1]), "Horizontal seam.");
+                if (vertical)
+                    for (int x = 0; x < image.width; x++)
+                        Assert.That(pixels[x], Is.EqualTo(pixels[(image.height - 1) * image.width + x]), "Vertical seam.");
+            }
+            finally { Object.DestroyImmediate(image); }
+        }
+
+        [TestCase("Player/Player", 2f)]
+        [TestCase("Enemies/ENM_Rifleman", 2f)]
+        [TestCase("Enemies/ENM_Grenadier", 2f)]
+        [TestCase("Level/Prisoner", 2f)]
+        [TestCase("Enemies/ENM_GatlingCart", 1f)]
+        [TestCase("Enemies/BOSS_ScarabCrusher", 1f)]
+        public void CharacterSize_ScalesPhysicalBody_WithoutResizingVehicles(string path, float scale)
+        {
+            var prefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/" + path + ".prefab");
+            var root = Object.Instantiate(prefab);
+            try
+            {
+                root.transform.position = new Vector3(1000f, 1000f, 0f);
+                root.SetActive(true);
+                Physics2D.SyncTransforms();
+                var box = root.GetComponent<BoxCollider2D>();
+                var capsule = root.GetComponent<CapsuleCollider2D>();
+                var collider = box != null ? (Collider2D)box : capsule;
+                Assert.That(collider, Is.Not.Null);
+                Vector2 size = box != null ? box.size : capsule.size;
+                Assert.That(root.transform.lossyScale.x, Is.EqualTo(scale));
+                Assert.That(root.transform.lossyScale.y, Is.EqualTo(scale));
+                Assert.That(collider.bounds.size.x, Is.EqualTo(size.x * scale).Within(0.001f));
+                Assert.That(collider.bounds.size.y, Is.EqualTo(size.y * scale).Within(0.001f));
+            }
+            finally { Object.DestroyImmediate(root); }
+        }
+    }
+
     public sealed class PlayerVisualAssetTests
     {
         [TestCase(0f, true, "IdleUp")]

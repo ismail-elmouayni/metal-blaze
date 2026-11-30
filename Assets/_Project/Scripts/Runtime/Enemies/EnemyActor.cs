@@ -177,6 +177,7 @@ namespace MetalSlugX.Enemies
             _factory.Lob(data, MuzzleWorld(localMuzzle), velocity, Team.Enemy, gameObject);
         }
 
-        private Vector2 MuzzleWorld(Vector2 local) => Position + new Vector2(local.x * _facing, local.y);
+        private Vector2 MuzzleWorld(Vector2 local) => Position +
+            (Vector2)transform.TransformVector(new Vector3(local.x * _facing, local.y, 0f));
     }
 }

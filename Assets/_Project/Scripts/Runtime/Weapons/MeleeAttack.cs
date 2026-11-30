@@ -18,12 +18,14 @@ namespace MetalSlugX.Weapons
         public bool IsBusy => _busy > 0f;
         public bool OnCooldown => _busy > 0f;
 
-        private Vector2 Center(int facing) => (Vector2)transform.position + new Vector2(boxOffset.x * facing, boxOffset.y);
+        private Vector2 Center(int facing) => transform.TransformPoint(new Vector3(boxOffset.x * facing, boxOffset.y, 0f));
+        private Vector2 WorldBoxSize => Vector2.Scale(boxSize,
+            new Vector2(Mathf.Abs(transform.lossyScale.x), Mathf.Abs(transform.lossyScale.y)));
 
         public bool HasTargetInRange(int facing)
         {
             var filter = Layers.Filter(detectMask, true);
-            int n = Physics2D.OverlapBox(Center(facing), boxSize, 0f, filter, PhysicsBuffers.Colliders);
+            int n = Physics2D.OverlapBox(Center(facing), WorldBoxSize, 0f, filter, PhysicsBuffers.Colliders);
             for (int i = 0; i < n; i++)
             {
                 if (!HurtboxRegistry.TryGet(PhysicsBuffers.Colliders[i], out var hb)) continue;
@@ -37,7 +39,7 @@ namespace MetalSlugX.Weapons
         {
             _busy = duration;
             var filter = Layers.Filter(hitMask, true);
-            int n = Physics2D.OverlapBox(Center(facing), boxSize, 0f, filter, PhysicsBuffers.Colliders);
+            int n = Physics2D.OverlapBox(Center(facing), WorldBoxSize, 0f, filter, PhysicsBuffers.Colliders);
             int count = HurtboxGather.Gather(n, _targets); // copy out first: a kill may trigger a nested explosion query
             int hits = 0;
             for (int i = 0; i < count; i++)
@@ -60,7 +62,7 @@ namespace MetalSlugX.Weapons
         private void OnDrawGizmosSelected()
         {
             Gizmos.color = Color.yellow;
-            Gizmos.DrawWireCube(Center(1), boxSize);
+            Gizmos.DrawWireCube(Center(1), WorldBoxSize);
         }
     }
 }
