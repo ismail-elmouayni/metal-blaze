@@ -1,0 +1,2615 @@
+fileFormatVersion: 2
+guid: 0880b6249a7f8164d921fcda60a8e2d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8375199319454432731
+    second: GeminiSoldierSheet_0
+  - first:
+      213: 7553955154984277947
+    second: GeminiSoldierSheet_1
+  - first:
+      213: 8428856380949910023
+    second: GeminiSoldierSheet_2
+  - first:
+      213: -7111334344525467415
+    second: GeminiSoldierSheet_3
+  - first:
+      213: -596348828797608706
+    second: GeminiSoldierSheet_4
+  - first:
+      213: -830063654270096062
+    second: GeminiSoldierSheet_5
+  - first:
+      213: 6352252657563274072
+    second: GeminiSoldierSheet_6
+  - first:
+      213: 1433588152705229778
+    second: GeminiSoldierSheet_7
+  - first:
+      213: -7240368470344339466
+    second: GeminiSoldierSheet_8
+  - first:
+      213: -5039675145448167616
+    second: GeminiSoldierSheet_9
+  - first:
+      213: 24972559631333574
+    second: GeminiSoldierSheet_10
+  - first:
+      213: 5943289513015673077
+    second: GeminiSoldierSheet_11
+  - first:
+      213: -2341647386116399159
+    second: GeminiSoldierSheet_12
+  - first:
+      213: 4290365300869959233
+    second: GeminiSoldierSheet_13
+  - first:
+      213: -4006232259104170450
+    second: GeminiSoldierSheet_14
+  - first:
+      213: -3581312170284689086
+    second: GeminiSoldierSheet_15
+  - first:
+      213: -2914481696502840255
+    second: GeminiSoldierSheet_16
+  - first:
+      213: 6781321877899412904
+    second: GeminiSoldierSheet_17
+  - first:
+      213: -4507959893804305502
+    second: GeminiSoldierSheet_18
+  - first:
+      213: -8612881273618625963
+    second: GeminiSoldierSheet_19
+  - first:
+      213: 731922481287789181
+    second: GeminiSoldierSheet_20
+  - first:
+      213: 2182196076303374163
+    second: GeminiSoldierSheet_21
+  - first:
+      213: -8382395281579179529
+    second: GeminiSoldierSheet_22
+  - first:
+      213: 7199536148160037077
+    second: GeminiSoldierSheet_23
+  - first:
+      213: 3936491370814289181
+    second: GeminiSoldierSheet_24
+  - first:
+      213: -2454945420601273314
+    second: GeminiSoldierSheet_25
+  - first:
+      213: 6471430479978325738
+    second: GeminiSoldierSheet_26
+  - first:
+      213: -6346876370066512250
+    second: GeminiSoldierSheet_27
+  - first:
+      213: 4492166334586490056
+    second: GeminiSoldierSheet_28
+  - first:
+      213: 1442197883579125767
+    second: GeminiSoldierSheet_29
+  - first:
+      213: 4054342165734741220
+    second: GeminiSoldierSheet_30
+  - first:
+      213: -3503746259357798173
+    second: GeminiSoldierSheet_31
+  - first:
+      213: -2815072516530949859
+    second: GeminiSoldierSheet_32
+  - first:
+      213: 2369303458892688846
+    second: GeminiSoldierSheet_33
+  - first:
+      213: -2147181827775623890
+    second: GeminiSoldierSheet_34
+  - first:
+      213: -206702207690721673
+    second: GeminiSoldierSheet_35
+  - first:
+      213: 806579139038253236
+    second: GeminiSoldierSheet_36
+  - first:
+      213: -601854930707306894
+    second: GeminiSoldierSheet_37
+  - first:
+      213: -8657592966662159781
+    second: GeminiSoldierSheet_38
+  - first:
+      213: -4393688329759299214
+    second: GeminiSoldierSheet_39
+  - first:
+      213: 7605037232210044594
+    second: GeminiSoldierSheet_40
+  - first:
+      213: -3233304748294259829
+    second: GeminiSoldierSheet_41
+  - first:
+      213: -5531715253666272291
+    second: GeminiSoldierSheet_42
+  - first:
+      213: 8471012082385803566
+    second: GeminiSoldierSheet_43
+  - first:
+      213: 3010497588308455227
+    second: GeminiSoldierSheet_44
+  - first:
+      213: -2452916265972335889
+    second: GeminiSoldierSheet_45
+  - first:
+      213: -1179195796100627995
+    second: GeminiSoldierSheet_46
+  - first:
+      213: -7257485971208670243
+    second: GeminiSoldierSheet_47
+  - first:
+      213: 965967566452266751
+    second: GeminiSoldierSheet_48
+  - first:
+      213: -6306518245739615815
+    second: GeminiSoldierSheet_49
+  - first:
+      213: -1395792137482463422
+    second: GeminiSoldierSheet_50
+  - first:
+      213: 3384460776364406348
+    second: GeminiSoldierSheet_51
+  - first:
+      213: 7328110505663065910
+    second: GeminiSoldierSheet_52
+  - first:
+      213: -4394462453300927894
+    second: GeminiSoldierSheet_53
+  - first:
+      213: 8742161871914326326
+    second: GeminiSoldierSheet_54
+  - first:
+      213: 495419307533274197
+    second: GeminiSoldierSheet_55
+  - first:
+      213: 6524260889185854453
+    second: GeminiSoldierSheet_56
+  - first:
+      213: 4036838333329151904
+    second: GeminiSoldierSheet_57
+  - first:
+      213: -3021718939317317938
+    second: GeminiSoldierSheet_58
+  - first:
+      213: -3722209715459097849
+    second: GeminiSoldierSheet_59
+  - first:
+      213: -5888434948634503335
+    second: GeminiSoldierSheet_60
+  - first:
+      213: -8071489597491208686
+    second: GeminiSoldierSheet_61
+  - first:
+      213: -840335216353992100
+    second: GeminiSoldierSheet_62
+  - first:
+      213: 2484299537511766520
+    second: GeminiSoldierSheet_63
+  - first:
+      213: -7648826865817224856
+    second: GeminiSoldierSheet_64
+  - first:
+      213: -7193338562762599742
+    second: GeminiSoldierSheet_65
+  - first:
+      213: 4897868165396795667
+    second: GeminiSoldierSheet_66
+  - first:
+      213: 3157590215205073530
+    second: GeminiSoldierSheet_67
+  - first:
+      213: 1144574405288307588
+    second: GeminiSoldierSheet_68
+  - first:
+      213: -1960259335627733379
+    second: GeminiSoldierSheet_69
+  - first:
+      213: -3131246482085680898
+    second: GeminiSoldierSheet_70
+  - first:
+      213: 5475778271797820960
+    second: GeminiSoldierSheet_71
+  - first:
+      213: 2784165296289655797
+    second: GeminiSoldierSheet_72
+  - first:
+      213: 7828445844409983162
+    second: GeminiSoldierSheet_73
+  - first:
+      213: -2509882520198475098
+    second: GeminiSoldierSheet_74
+  - first:
+      213: 3851136891789937854
+    second: GeminiSoldierSheet_75
+  - first:
+      213: 7691790149389407343
+    second: GeminiSoldierSheet_76
+  - first:
+      213: -7182516973526107514
+    second: GeminiSoldierSheet_77
+  - first:
+      213: 9208128744450920753
+    second: GeminiSoldierSheet_78
+  - first:
+      213: 6624657211516272309
+    second: GeminiSoldierSheet_79
+  - first:
+      213: 7741468166985638972
+    second: GeminiSoldierSheet_80
+  - first:
+      213: -1708873874884676017
+    second: GeminiSoldierSheet_81
+  - first:
+      213: 532272285352349531
+    second: GeminiSoldierSheet_82
+  - first:
+      213: -578495838607834968
+    second: GeminiSoldierSheet_83
+  - first:
+      213: 5979013609566046133
+    second: GeminiSoldierSheet_84
+  - first:
+      213: -871392665448566979
+    second: GeminiSoldierSheet_85
+  - first:
+      213: 6362741900337350504
+    second: GeminiSoldierSheet_86
+  - first:
+      213: 3353208743439626014
+    second: GeminiSoldierSheet_87
+  - first:
+      213: -5683754432895511150
+    second: GeminiSoldierSheet_88
+  - first:
+      213: -5966167007307470530
+    second: GeminiSoldierSheet_89
+  - first:
+      213: 389605855863104697
+    second: GeminiSoldierSheet_90
+  - first:
+      213: 1264049771176139035
+    second: GeminiSoldierSheet_91
+  - first:
+      213: 232683774065753186
+    second: GeminiSoldierSheet_92
+  - first:
+      213: -5192299507260274275
+    second: GeminiSoldierSheet_93
+  - first:
+      213: 3082065622252697954
+    second: GeminiSoldierSheet_94
+  - first:
+      213: 427873896227982944
+    second: GeminiSoldierSheet_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1389
+        width: 167
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddbc27486faa3470800000000000000
+      internalID: 8375199319454432731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_1
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1388
+        width: 166
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7911ed03a05d860800000000000000
+      internalID: 7553955154984277947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_2
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 1393
+        width: 161
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702dd41783059f470800000000000000
+      internalID: 8428856380949910023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_3
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1387
+        width: 169
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0368357177f4d90800000000000000
+      internalID: -7111334344525467415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_4
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 1391
+        width: 169
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc5c4956e759b7f0800000000000000
+      internalID: -596348828797608706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_5
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 1391
+        width: 189
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24da44a11850b74f0800000000000000
+      internalID: -830063654270096062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_6
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1048
+        width: 232
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b0799e22cb72850800000000000000
+      internalID: 6352252657563274072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_7
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 1046
+        width: 219
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3243454d025e310800000000000000
+      internalID: 1433588152705229778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_8
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1047
+        width: 179
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffef22cc3b058b90800000000000000
+      internalID: -7240368470344339466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_9
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 1040
+        width: 203
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0476234182a7f0ab0800000000000000
+      internalID: -5039675145448167616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_10
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1058
+        width: 217
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c835f12968b85000800000000000000
+      internalID: 24972559631333574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_11
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1108
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f08a9cb25eca7250800000000000000
+      internalID: 5943289513015673077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_12
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 1045
+        width: 162
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf5f41eb1cc08fd0800000000000000
+      internalID: -2341647386116399159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_13
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 1092
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e040382807a8b30800000000000000
+      internalID: 4290365300869959233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_14
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1042
+        width: 52
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e926c7cf00768c0800000000000000
+      internalID: -4006232259104170450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_15
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 699
+        width: 179
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249d5644e8f9c4ec0800000000000000
+      internalID: -3581312170284689086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_16
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 707
+        width: 233
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144029fa65ead87d0800000000000000
+      internalID: -2914481696502840255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_17
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 734
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a587c7a1581c1e50800000000000000
+      internalID: 6781321877899412904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_18
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 759
+        width: 215
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3361c5c528071c0800000000000000
+      internalID: -4507959893804305502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_19
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 700
+        width: 237
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a09595d16e87880800000000000000
+      internalID: -8612881273618625963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_20
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 725
+        width: 174
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7af74c6e9f482a00800000000000000
+      internalID: 731922481287789181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_21
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 756
+        width: 177
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357505605c7b84e10800000000000000
+      internalID: 2182196076303374163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_22
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 722
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1009a37efbbab80800000000000000
+      internalID: -8382395281579179529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_23
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 721
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0c9a26bf3e9e360800000000000000
+      internalID: 7199536148160037077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_24
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 701
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15b6ca9b0a31a630800000000000000
+      internalID: 3936491370814289181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_25
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 706
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14d61695284eedd0800000000000000
+      internalID: -2454945420601273314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_26
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 355
+        width: 194
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae66eb30cb32fc950800000000000000
+      internalID: 6471430479978325738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_27
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 355
+        width: 173
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6866dd0919d5be7a0800000000000000
+      internalID: -6346876370066512250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_28
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 356
+        width: 213
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc0ff41b71675e30800000000000000
+      internalID: 4492166334586490056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_29
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 354
+        width: 198
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700dd828557b30410800000000000000
+      internalID: 1442197883579125767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_30
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 654
+        width: 44
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4d18a08bae34830800000000000000
+      internalID: 4054342165734741220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_31
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 681
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0ffdb3751306fc0800000000000000
+      internalID: -3503746259357798173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_32
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 357
+        width: 145
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11353b067adee8d0800000000000000
+      internalID: -2815072516530949859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_33
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 356
+        width: 139
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd276851f471e020800000000000000
+      internalID: 2369303458892688846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_34
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 654
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d824ff08da332e0800000000000000
+      internalID: -2147181827775623890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_35
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 553
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7763e40ff65a12df0800000000000000
+      internalID: -206702207690721673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_36
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 555
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b09d99147b813b00800000000000000
+      internalID: 806579139038253236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_37
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 413
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276afd81128c5a7f0800000000000000
+      internalID: -601854930707306894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_38
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 413
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b528e24111d0ad780800000000000000
+      internalID: -8657592966662159781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_39
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 393
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279eaea2ebb7603c0800000000000000
+      internalID: -4393688329759299214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_40
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 70
+        width: 166
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6ef79c1158a8960800000000000000
+      internalID: 7605037232210044594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_41
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 340
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b3653567ef023d0800000000000000
+      internalID: -3233304748294259829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_42
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 339
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbac9af8466b33b0800000000000000
+      internalID: -5531715253666272291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_43
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 10
+        width: 123
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29d5aa8b941f8570800000000000000
+      internalID: 8471012082385803566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_44
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 330
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fab443b9f67c920800000000000000
+      internalID: 3010497588308455227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_45
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 12
+        width: 175
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feaf0f6f6ad75fdd0800000000000000
+      internalID: -2452916265972335889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_46
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 329
+        width: 35
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1c9cccba7a2afe0800000000000000
+      internalID: -1179195796100627995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_47
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 331
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3f9b306fa384b90800000000000000
+      internalID: -7257485971208670243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_48
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 8
+        width: 166
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff69fee326ec76d00800000000000000
+      internalID: 965967566452266751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_49
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 340
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9ab21a11fba78a0800000000000000
+      internalID: -6306518245739615815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_50
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 80
+        width: 191
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2471319327621ace0800000000000000
+      internalID: -1395792137482463422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_51
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 314
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46717bf42508fe20800000000000000
+      internalID: 3384460776364406348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_52
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 10
+        width: 126
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63feadccdada2b560800000000000000
+      internalID: 7328110505663065910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_53
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 318
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62e43c7eabb303c0800000000000000
+      internalID: -4394462453300927894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_54
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 326
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639da6097e5625970800000000000000
+      internalID: 8742161871914326326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_55
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 322
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c04604c3510e600800000000000000
+      internalID: 495419307533274197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_56
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 302
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3a5e136b4da8a50800000000000000
+      internalID: 6524260889185854453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_57
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 230
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a793c9731bb50830800000000000000
+      internalID: 4036838333329151904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_58
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 212
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ececbea62a2b016d0800000000000000
+      internalID: -3021718939317317938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_59
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 206
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b7d822cfd085cc0800000000000000
+      internalID: -3722209715459097849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_60
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 198
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95715abcc93184ea0800000000000000
+      internalID: -5888434948634503335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_61
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 184
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e9645c9fe4cff80800000000000000
+      internalID: -8071489597491208686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_62
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 184
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5228f0b2978654f0800000000000000
+      internalID: -840335216353992100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_63
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 171
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f95e0954410a7220800000000000000
+      internalID: 2484299537511766520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_64
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 179
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869ff72ad78e9d590800000000000000
+      internalID: -7648826865817224856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_65
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 169
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c29a6960b02c2c90800000000000000
+      internalID: -7193338562762599742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_66
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 154
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3119b2b7529b8f340800000000000000
+      internalID: 4897868165396795667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_67
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 140
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a723c83329302db20800000000000000
+      internalID: 3157590215205073530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_68
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 133
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ba63e7b5852ef00800000000000000
+      internalID: 1144574405288307588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_69
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 131
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7604482582cbc4e0800000000000000
+      internalID: -1960259335627733379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_70
+      rect:
+        serializedVersion: 2
+        x: 1797
+        y: 137
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef867132ae39b84d0800000000000000
+      internalID: -3131246482085680898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_71
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 114
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ebf47835fddfb40800000000000000
+      internalID: 5475778271797820960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_72
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 96
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fba059f59753a620800000000000000
+      internalID: 2784165296289655797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_73
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 92
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0a073c40a34ac60800000000000000
+      internalID: 7828445844409983162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_74
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 87
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a29b93552b1b2dd0800000000000000
+      internalID: -2509882520198475098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_75
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 77
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc8a80599cf17530800000000000000
+      internalID: 3851136891789937854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_76
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 61
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f645435536abeba60800000000000000
+      internalID: 7691790149389407343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_77
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 68
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a33cffdd2925c90800000000000000
+      internalID: -7182516973526107514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_78
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 49
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1319f0b6e48d9cf70800000000000000
+      internalID: 9208128744450920753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_79
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 51
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be382b82a28feb50800000000000000
+      internalID: 6624657211516272309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_80
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 34
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c346c2528483f6b60800000000000000
+      internalID: 7741468166985638972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_81
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 29
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46bd89c34cd848e0800000000000000
+      internalID: -1708873874884676017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_82
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 23
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f463cc2d2036700800000000000000
+      internalID: 532272285352349531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_83
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 21
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a00dbb8915c8f7f0800000000000000
+      internalID: -578495838607834968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_84
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 23
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b709612339b9f250800000000000000
+      internalID: 5979013609566046133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_85
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 12
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fae04dcf038e3f0800000000000000
+      internalID: -871392665448566979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_86
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 14
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8670a1f0c000d4850800000000000000
+      internalID: 6362741900337350504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_87
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 15
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fe37a069df88e20800000000000000
+      internalID: 3353208743439626014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_88
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 18
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29516b4057f3f11b0800000000000000
+      internalID: -5683754432895511150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_89
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 14
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3968ca87bae33da0800000000000000
+      internalID: -5966167007307470530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_90
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 18
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4e1213678286500800000000000000
+      internalID: 389605855863104697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_91
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 12
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b191e55d19eca8110800000000000000
+      internalID: 1264049771176139035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_92
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 13
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26cbf22e8a8aa3300800000000000000
+      internalID: 232683774065753186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_93
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 19
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99c05eab1f31f7b0800000000000000
+      internalID: -5192299507260274275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_94
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 20
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269b0dc9a52b5ca20800000000000000
+      internalID: 3082065622252697954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GeminiSoldierSheet_95
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 24
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ec459aa0d10f500800000000000000
+      internalID: 427873896227982944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GeminiSoldierSheet_0: 8375199319454432731
+      GeminiSoldierSheet_1: 7553955154984277947
+      GeminiSoldierSheet_10: 24972559631333574
+      GeminiSoldierSheet_11: 5943289513015673077
+      GeminiSoldierSheet_12: -2341647386116399159
+      GeminiSoldierSheet_13: 4290365300869959233
+      GeminiSoldierSheet_14: -4006232259104170450
+      GeminiSoldierSheet_15: -3581312170284689086
+      GeminiSoldierSheet_16: -2914481696502840255
+      GeminiSoldierSheet_17: 6781321877899412904
+      GeminiSoldierSheet_18: -4507959893804305502
+      GeminiSoldierSheet_19: -8612881273618625963
+      GeminiSoldierSheet_2: 8428856380949910023
+      GeminiSoldierSheet_20: 731922481287789181
+      GeminiSoldierSheet_21: 2182196076303374163
+      GeminiSoldierSheet_22: -8382395281579179529
+      GeminiSoldierSheet_23: 7199536148160037077
+      GeminiSoldierSheet_24: 3936491370814289181
+      GeminiSoldierSheet_25: -2454945420601273314
+      GeminiSoldierSheet_26: 6471430479978325738
+      GeminiSoldierSheet_27: -6346876370066512250
+      GeminiSoldierSheet_28: 4492166334586490056
+      GeminiSoldierSheet_29: 1442197883579125767
+      GeminiSoldierSheet_3: -7111334344525467415
+      GeminiSoldierSheet_30: 4054342165734741220
+      GeminiSoldierSheet_31: -3503746259357798173
+      GeminiSoldierSheet_32: -2815072516530949859
+      GeminiSoldierSheet_33: 2369303458892688846
+      GeminiSoldierSheet_34: -2147181827775623890
+      GeminiSoldierSheet_35: -206702207690721673
+      GeminiSoldierSheet_36: 806579139038253236
+      GeminiSoldierSheet_37: -601854930707306894
+      GeminiSoldierSheet_38: -8657592966662159781
+      GeminiSoldierSheet_39: -4393688329759299214
+      GeminiSoldierSheet_4: -596348828797608706
+      GeminiSoldierSheet_40: 7605037232210044594
+      GeminiSoldierSheet_41: -3233304748294259829
+      GeminiSoldierSheet_42: -5531715253666272291
+      GeminiSoldierSheet_43: 8471012082385803566
+      GeminiSoldierSheet_44: 3010497588308455227
+      GeminiSoldierSheet_45: -2452916265972335889
+      GeminiSoldierSheet_46: -1179195796100627995
+      GeminiSoldierSheet_47: -7257485971208670243
+      GeminiSoldierSheet_48: 965967566452266751
+      GeminiSoldierSheet_49: -6306518245739615815
+      GeminiSoldierSheet_5: -830063654270096062
+      GeminiSoldierSheet_50: -1395792137482463422
+      GeminiSoldierSheet_51: 3384460776364406348
+      GeminiSoldierSheet_52: 7328110505663065910
+      GeminiSoldierSheet_53: -4394462453300927894
+      GeminiSoldierSheet_54: 8742161871914326326
+      GeminiSoldierSheet_55: 495419307533274197
+      GeminiSoldierSheet_56: 6524260889185854453
+      GeminiSoldierSheet_57: 4036838333329151904
+      GeminiSoldierSheet_58: -3021718939317317938
+      GeminiSoldierSheet_59: -3722209715459097849
+      GeminiSoldierSheet_6: 6352252657563274072
+      GeminiSoldierSheet_60: -5888434948634503335
+      GeminiSoldierSheet_61: -8071489597491208686
+      GeminiSoldierSheet_62: -840335216353992100
+      GeminiSoldierSheet_63: 2484299537511766520
+      GeminiSoldierSheet_64: -7648826865817224856
+      GeminiSoldierSheet_65: -7193338562762599742
+      GeminiSoldierSheet_66: 4897868165396795667
+      GeminiSoldierSheet_67: 3157590215205073530
+      GeminiSoldierSheet_68: 1144574405288307588
+      GeminiSoldierSheet_69: -1960259335627733379
+      GeminiSoldierSheet_7: 1433588152705229778
+      GeminiSoldierSheet_70: -3131246482085680898
+      GeminiSoldierSheet_71: 5475778271797820960
+      GeminiSoldierSheet_72: 2784165296289655797
+      GeminiSoldierSheet_73: 7828445844409983162
+      GeminiSoldierSheet_74: -2509882520198475098
+      GeminiSoldierSheet_75: 3851136891789937854
+      GeminiSoldierSheet_76: 7691790149389407343
+      GeminiSoldierSheet_77: -7182516973526107514
+      GeminiSoldierSheet_78: 9208128744450920753
+      GeminiSoldierSheet_79: 6624657211516272309
+      GeminiSoldierSheet_8: -7240368470344339466
+      GeminiSoldierSheet_80: 7741468166985638972
+      GeminiSoldierSheet_81: -1708873874884676017
+      GeminiSoldierSheet_82: 532272285352349531
+      GeminiSoldierSheet_83: -578495838607834968
+      GeminiSoldierSheet_84: 5979013609566046133
+      GeminiSoldierSheet_85: -871392665448566979
+      GeminiSoldierSheet_86: 6362741900337350504
+      GeminiSoldierSheet_87: 3353208743439626014
+      GeminiSoldierSheet_88: -5683754432895511150
+      GeminiSoldierSheet_89: -5966167007307470530
+      GeminiSoldierSheet_9: -5039675145448167616
+      GeminiSoldierSheet_90: 389605855863104697
+      GeminiSoldierSheet_91: 1264049771176139035
+      GeminiSoldierSheet_92: 232683774065753186
+      GeminiSoldierSheet_93: -5192299507260274275
+      GeminiSoldierSheet_94: 3082065622252697954
+      GeminiSoldierSheet_95: 427873896227982944
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

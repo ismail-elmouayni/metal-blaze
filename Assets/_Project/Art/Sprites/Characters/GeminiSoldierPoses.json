@@ -1,0 +1,138 @@
+{
+  "source": "GeminiSoldierSheet.png",
+  "origin": "top-left",
+  "columns": 8,
+  "rows": 2,
+  "frameWidth": 216,
+  "frameHeight": 332,
+  "frames": [
+    {
+      "name": "WeightShift_00",
+      "x": 0,
+      "y": 0,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "WeightShift_01",
+      "x": 216,
+      "y": 0,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "WeightShift_02",
+      "x": 432,
+      "y": 0,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "WeightShift_03",
+      "x": 648,
+      "y": 0,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "WeightShift_04",
+      "x": 864,
+      "y": 0,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "WeightShift_05",
+      "x": 1080,
+      "y": 0,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "WeightShift_06",
+      "x": 1296,
+      "y": 0,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "WeightShift_07",
+      "x": 1512,
+      "y": 0,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "DuckRecover_00",
+      "x": 0,
+      "y": 332,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "DuckRecover_01",
+      "x": 216,
+      "y": 332,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "DuckRecover_02",
+      "x": 432,
+      "y": 332,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "DuckRecover_03",
+      "x": 648,
+      "y": 332,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "DuckRecover_04",
+      "x": 864,
+      "y": 332,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "DuckRecover_05",
+      "x": 1080,
+      "y": 332,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "DuckRecover_06",
+      "x": 1296,
+      "y": 332,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    },
+    {
+      "name": "DuckRecover_07",
+      "x": 1512,
+      "y": 332,
+      "width": 216,
+      "height": 332,
+      "durationMs": 100
+    }
+  ]
+}

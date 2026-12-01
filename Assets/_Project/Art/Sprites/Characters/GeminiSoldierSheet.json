@@ -1,0 +1,257 @@
+{
+  "source": "Gemini_Generated_Gif_myvh5jmyvh5jmyvh.gif",
+  "origin": "top-left",
+  "columns": 6,
+  "rows": 5,
+  "frameWidth": 309,
+  "frameHeight": 346,
+  "loopCount": 0,
+  "sourceCrop": [
+    157,
+    0,
+    466,
+    346
+  ],
+  "frames": [
+    {
+      "name": "GeminiSoldier_00",
+      "x": 0,
+      "y": 0,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_01",
+      "x": 309,
+      "y": 0,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_02",
+      "x": 618,
+      "y": 0,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_03",
+      "x": 927,
+      "y": 0,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_04",
+      "x": 1236,
+      "y": 0,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_05",
+      "x": 1545,
+      "y": 0,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_06",
+      "x": 0,
+      "y": 346,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_07",
+      "x": 309,
+      "y": 346,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_08",
+      "x": 618,
+      "y": 346,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_09",
+      "x": 927,
+      "y": 346,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_10",
+      "x": 1236,
+      "y": 346,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_11",
+      "x": 1545,
+      "y": 346,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_12",
+      "x": 0,
+      "y": 692,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_13",
+      "x": 309,
+      "y": 692,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_14",
+      "x": 618,
+      "y": 692,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_15",
+      "x": 927,
+      "y": 692,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_16",
+      "x": 1236,
+      "y": 692,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_17",
+      "x": 1545,
+      "y": 692,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_18",
+      "x": 0,
+      "y": 1038,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_19",
+      "x": 309,
+      "y": 1038,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_20",
+      "x": 618,
+      "y": 1038,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_21",
+      "x": 927,
+      "y": 1038,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_22",
+      "x": 1236,
+      "y": 1038,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_23",
+      "x": 1545,
+      "y": 1038,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_24",
+      "x": 0,
+      "y": 1384,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_25",
+      "x": 309,
+      "y": 1384,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_26",
+      "x": 618,
+      "y": 1384,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_27",
+      "x": 927,
+      "y": 1384,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_28",
+      "x": 1236,
+      "y": 1384,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    },
+    {
+      "name": "GeminiSoldier_29",
+      "x": 1545,
+      "y": 1384,
+      "width": 309,
+      "height": 346,
+      "durationMs": 100
+    }
+  ]
+}

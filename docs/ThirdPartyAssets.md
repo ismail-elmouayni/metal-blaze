@@ -78,6 +78,14 @@ Downloaded 2026-11-29.
 - Regeneration also writes looping idle/aim/walk-up/run-up GIFs and contact sheets to
   `Screenshots/` for visual inspection; these previews are not imported into gameplay.
 
+## Alternate Gemini soldier poses
+- `GeminiSoldierPoses.png` is generated from the standing frame of `GeminiSoldierSheet.png`
+  in `Assets/_Project/Art/Sprites/Characters/`. Row 1 is a weight shift; row 2 is a
+  duck-and-recover. Both use eight frames at 10 fps and a shared ground pivot.
+- Regenerate with `python AgentScripts/GenerateGeminiPoses.py` (Pillow and NumPy), then
+  slice with `unity command script run --file AgentScripts/ImportGeminiSoldier.cs --entry ImportGeminiSoldier.Poses`.
+  This does not assign sprites to the player. A looping preview is written to `Screenshots/GeminiSoldierPoses.gif`.
+
 ## Original Stage One environment
 - User-supplied source: `Assets/_Project/Art/Sprites/Environment/Moroccan Medina Pixel Art Tileset.png`.
   The source is preserved unchanged; no third-party license is assigned to this original artwork.

@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 5f9c09840aa4b3f4eb81ea8fda8b2061
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5334562706989423185
+    second: GeminiSoldierPoses_0
+  - first:
+      213: -2723065254003995767
+    second: GeminiSoldierPoses_1
+  - first:
+      213: 6330379988437375309
+    second: GeminiSoldierPoses_2
+  - first:
+      213: 6165950365715823071
+    second: GeminiSoldierPoses_3
+  - first:
+      213: -2049435796330921260
+    second: GeminiSoldierPoses_4
+  - first:
+      213: 5528499196484475042
+    second: GeminiSoldierPoses_5
+  - first:
+      213: 6574520170992205351
+    second: GeminiSoldierPoses_6
+  - first:
+      213: 2637278768654800524
+    second: GeminiSoldierPoses_7
+  - first:
+      213: -292581575974458477
+    second: GeminiSoldierPoses_8
+  - first:
+      213: -4050473403920099085
+    second: GeminiSoldierPoses_9
+  - first:
+      213: 86622735710255885
+    second: GeminiSoldierPoses_10
+  - first:
+      213: -4249773099584579059
+    second: GeminiSoldierPoses_11
+  - first:
+      213: -7377456378919347209
+    second: GeminiSoldierPoses_12
+  - first:
+      213: -1265363214690071438
+    second: GeminiSoldierPoses_13
+  - first:
+      213: 5652425962735459481
+    second: GeminiSoldierPoses_14
+  - first:
+      213: -2856687352183758726
+    second: GeminiSoldierPoses_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 220
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WeightShift_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 332
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2474a037c92e3e47b41eec8f4035f08
+      internalID: 1679298727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeightShift_01
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 332
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ae54d053b0900546979d8a2d06af331
+      internalID: 1426358510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeightShift_02
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 332
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46819116cd2054c4da5ff636a84b9f35
+      internalID: -429618997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeightShift_03
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 332
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05baf9a188f940e4a96d14c4bb113ab8
+      internalID: 1955670017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeightShift_04
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 332
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19399570026b0a849a4f715ce64d8853
+      internalID: -215296674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeightShift_05
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 332
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a2f5d7ab8ff5364f8f54785527aa74a
+      internalID: 1614183496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeightShift_06
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 332
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf38e6594e1af99448c28a526b8e899b
+      internalID: 1652408234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeightShift_07
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 332
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 844150acda588a54fa93c41efe0ddc7d
+      internalID: 1211426425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckRecover_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a646ac0b376b96f49ad27adab04475bb
+      internalID: 98080623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckRecover_01
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 0
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 356ccb619037d2f4190f13885cd16d80
+      internalID: -378665586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckRecover_02
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d686b803f4c0f4fa6e4f12aabbb70c
+      internalID: 512055321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckRecover_03
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34a8740b5cd460f47aee57d1269ad3bb
+      internalID: 421491611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckRecover_04
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5be6653fbfea41458e15d169b155b14
+      internalID: 1721880822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckRecover_05
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea0e4c6b0f7a43b43a28f8cd207e6e3b
+      internalID: 1501739627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckRecover_06
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 0
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac8231c6455d7de4c874e9164efe6f84
+      internalID: -1940971378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckRecover_07
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 0
+        width: 216
+        height: 332
+      alignment: 9
+      pivot: {x: 0.5, y: 0.030120483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c09d14e3e159f064c944aa0e919a7bdc
+      internalID: 1168747863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 55e42e01d4d54c544b5cf048c7218a38
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DuckRecover_00: 98080623
+      DuckRecover_01: -378665586
+      DuckRecover_02: 512055321
+      DuckRecover_03: 421491611
+      DuckRecover_04: 1721880822
+      DuckRecover_05: 1501739627
+      DuckRecover_06: -1940971378
+      DuckRecover_07: 1168747863
+      WeightShift_00: 1679298727
+      WeightShift_01: 1426358510
+      WeightShift_02: -429618997
+      WeightShift_03: 1955670017
+      WeightShift_04: -215296674
+      WeightShift_05: 1614183496
+      WeightShift_06: 1652408234
+      WeightShift_07: 1211426425
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

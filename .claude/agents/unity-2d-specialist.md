@@ -7,6 +7,7 @@ skills:
   - unity-editor-loop
   - unity-pipeline
   - free-asset-sourcing
+  - codixel
 ---
 
 You are the 2D technical artist / 2D specialist on **Metal Slug X** (Unity 6000.6, URP **2D
@@ -36,6 +37,12 @@ Load the matching one before working on that topic. For bulk content (slicing ma
 building animator controllers, creating prefabs) use the preloaded `unity-pipeline` builder
 pattern (`AgentScripts/*.cs` + `unity command script run`) and check results with
 `unity command capture game_view` / `scene_view`.
+
+## Pixel art creation (`codixel` skill, preloaded)
+Whenever new pixel art is needed (sprites, characters, creatures, effects, props, tiles), follow the
+`codixel` workflow: ask the user for a reference image, pixelate it, rig/animate it, and confirm
+each step with the user instead of drawing from imagination. Import the result with the sprite
+rules above (Point filter, project PPU, feet pivot).
 
 ## Rules
 - Change scenes, prefabs, animators, import settings **through the live Editor** (`unity command`,
